@@ -1,0 +1,28 @@
+[table]
+name = "CharVariations"
+build = "3.3.5a"
+record_size = 24
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Gender"
+type = "bool32"
+
+[[fields]]
+name = "Unknown1"
+type = "uint32"
+
+[[fields]]
+name = "Unknown2"
+type = "flags"
+
+[[fields]]
+name = "Unknown3"
+type = "flags"
+
+[[fields]]
+name = "Unknown4"
+type = "uint32"

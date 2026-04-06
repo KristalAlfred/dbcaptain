@@ -1,0 +1,71 @@
+[table]
+name = "WorldStateUI"
+build = "3.3.5a"
+record_size = 256
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "int32"
+
+[[fields]]
+name = "AreaID"
+type = "uint32"
+
+[[fields]]
+name = "PhaseShift"
+type = "uint32"
+
+[[fields]]
+name = "Icon"
+type = "string_ref"
+
+[[fields]]
+name = "Text"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Description"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "RealState"
+type = "int32"
+
+[[fields]]
+name = "WorldState"
+type = "uint32"
+
+[[fields]]
+name = "Type"
+type = "uint32"
+
+[[fields]]
+name = "DynamicIcon"
+type = "string_ref"
+
+[[fields]]
+name = "DynamicTooltip"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "ExtendedUI"
+type = "string_ref"
+
+[[fields]]
+name = "ExtendedUIStateVariable1"
+type = "uint32"
+
+[[fields]]
+name = "ExtendedUIStateVariable2"
+type = "uint32"
+
+[[fields]]
+name = "ExtendedUIStateVariable3"
+type = "uint32"

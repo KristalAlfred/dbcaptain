@@ -1,0 +1,48 @@
+[table]
+name = "QuestFactionReward"
+build = "3.3.5a"
+record_size = 44
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty1"
+type = "int32"
+
+[[fields]]
+name = "Difficulty2"
+type = "int32"
+
+[[fields]]
+name = "Difficulty3"
+type = "int32"
+
+[[fields]]
+name = "Difficulty4"
+type = "int32"
+
+[[fields]]
+name = "Difficulty5"
+type = "int32"
+
+[[fields]]
+name = "Difficulty6"
+type = "int32"
+
+[[fields]]
+name = "Difficulty7"
+type = "int32"
+
+[[fields]]
+name = "Difficulty8"
+type = "int32"
+
+[[fields]]
+name = "Difficulty9"
+type = "int32"
+
+[[fields]]
+name = "Difficulty10"
+type = "int32"

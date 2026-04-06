@@ -1,0 +1,32 @@
+[table]
+name = "CinematicCamera"
+build = "3.3.5a"
+record_size = 28
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Model"
+type = "string_ref"
+
+[[fields]]
+name = "SoundID"
+type = "uint32"
+
+[[fields]]
+name = "OriginX"
+type = "float32"
+
+[[fields]]
+name = "OriginY"
+type = "float32"
+
+[[fields]]
+name = "OriginZ"
+type = "float32"
+
+[[fields]]
+name = "OriginFacing"
+type = "float32"

@@ -1,0 +1,52 @@
+[table]
+name = "CharacterFacialHairStyles"
+build = "3.3.5a"
+record_size = 48
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "RaceID"
+type = "uint32"
+
+[[fields]]
+name = "Gender"
+type = "uint32"
+
+[[fields]]
+name = "VariationID"
+type = "uint32"
+
+[[fields]]
+name = "Unknown1"
+type = "uint32"
+
+[[fields]]
+name = "Unknown2"
+type = "uint32"
+
+[[fields]]
+name = "Unknown3"
+type = "uint32"
+
+[[fields]]
+name = "Geoset1"
+type = "uint32"
+
+[[fields]]
+name = "Geoset2"
+type = "uint32"
+
+[[fields]]
+name = "Geoset3"
+type = "uint32"
+
+[[fields]]
+name = "Geoset4"
+type = "uint32"
+
+[[fields]]
+name = "Geoset5"
+type = "uint32"

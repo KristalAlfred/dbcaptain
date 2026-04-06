@@ -1,0 +1,64 @@
+[table]
+name = "SkillLineAbility"
+build = "3.3.5a"
+record_size = 60
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SkillLine"
+type = "uint32"
+
+[[fields]]
+name = "Spell"
+type = "uint32"
+
+[[fields]]
+name = "RaceMask"
+type = "flags"
+
+[[fields]]
+name = "ClassMask"
+type = "flags"
+
+[[fields]]
+name = "ExcludeRace"
+type = "flags"
+
+[[fields]]
+name = "ExcludeClass"
+type = "flags"
+
+[[fields]]
+name = "MinSkillLineRank"
+type = "uint32"
+
+[[fields]]
+name = "SupercededBySpell"
+type = "uint32"
+
+[[fields]]
+name = "AcquireMethod"
+type = "uint32"
+
+[[fields]]
+name = "TrivialSkillLineRankHigh"
+type = "uint32"
+
+[[fields]]
+name = "TrivialSkillLineRankLow"
+type = "uint32"
+
+[[fields]]
+name = "CharacterPoints1"
+type = "uint32"
+
+[[fields]]
+name = "CharacterPoints2"
+type = "uint32"
+
+[[fields]]
+name = "NumSkillUps"
+type = "uint32"

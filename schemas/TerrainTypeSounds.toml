@@ -1,0 +1,8 @@
+[table]
+name = "TerrainTypeSounds"
+build = "3.3.5a"
+record_size = 4
+
+[[fields]]
+name = "ID"
+type = "uint32"

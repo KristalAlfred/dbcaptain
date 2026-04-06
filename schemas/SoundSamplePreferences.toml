@@ -1,0 +1,88 @@
+[table]
+name = "SoundSamplePreferences"
+build = "3.3.5a"
+record_size = 84
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "EAX1EffectLevel"
+type = "float32"
+
+[[fields]]
+name = "EAX2SampleDirect"
+type = "uint32"
+
+[[fields]]
+name = "EAX2SampleDirectHF"
+type = "uint32"
+
+[[fields]]
+name = "EAX2SampleRoom"
+type = "uint32"
+
+[[fields]]
+name = "EAX2SampleRoomHF"
+type = "uint32"
+
+[[fields]]
+name = "EAX2SampleObstruction"
+type = "float32"
+
+[[fields]]
+name = "EAX2SampleObstructionLFRatio"
+type = "float32"
+
+[[fields]]
+name = "EAX2SampleOcclusion"
+type = "float32"
+
+[[fields]]
+name = "EAX2SampleOcclusionLFRatio"
+type = "float32"
+
+[[fields]]
+name = "EAX2SampleOcclusionRoomRatio"
+type = "float32"
+
+[[fields]]
+name = "EAX2SampleRoomRolloff"
+type = "float32"
+
+[[fields]]
+name = "EAX2SampleAirAbsorption"
+type = "float32"
+
+[[fields]]
+name = "EAX2SampleOutsideVolumeHF"
+type = "uint32"
+
+[[fields]]
+name = "EAX3SampleOcclusionDirectRatio"
+type = "float32"
+
+[[fields]]
+name = "EAX3SampleExclusion"
+type = "float32"
+
+[[fields]]
+name = "EAX3SampleExclusionLFRatio"
+type = "float32"
+
+[[fields]]
+name = "EAX3SampleDopplerFactor"
+type = "float32"
+
+[[fields]]
+name = "Fast2DPredelayTime"
+type = "float32"
+
+[[fields]]
+name = "Fast2DDamping"
+type = "float32"
+
+[[fields]]
+name = "Fast2DReverbTime"
+type = "float32"

@@ -1,0 +1,16 @@
+[table]
+name = "SpellVisualKitAreaModel"
+build = "3.3.5a"
+record_size = 12
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"
+
+[[fields]]
+name = "EnumID"
+type = "uint32"

@@ -1,0 +1,13 @@
+[table]
+name = "SpellFocusObject"
+build = "3.3.5a"
+record_size = 72
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9

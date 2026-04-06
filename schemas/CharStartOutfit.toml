@@ -1,0 +1,300 @@
+[table]
+name = "CharStartOutfit"
+build = "3.3.5a"
+record_size = 296
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "RaceClassGenderOutfit"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_1"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_2"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_3"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_4"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_5"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_6"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_7"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_8"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_9"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_10"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_11"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_12"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_13"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_14"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_15"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_16"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_17"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_18"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_19"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_20"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_21"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_22"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_23"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_24"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_1"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_2"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_3"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_4"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_5"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_6"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_7"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_8"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_9"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_10"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_11"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_12"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_13"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_14"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_15"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_16"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_17"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_18"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_19"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_20"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_21"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_22"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_23"
+type = "uint32"
+
+[[fields]]
+name = "DisplayInfoID_24"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_1"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_2"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_3"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_4"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_5"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_6"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_7"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_8"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_9"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_10"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_11"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_12"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_13"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_14"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_15"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_16"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_17"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_18"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_19"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_20"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_21"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_22"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_23"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType_24"
+type = "uint32"

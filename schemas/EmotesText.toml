@@ -1,0 +1,88 @@
+[table]
+name = "EmotesText"
+build = "3.3.5a"
+record_size = 76
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"
+
+[[fields]]
+name = "EmoteID"
+type = "uint32"
+
+[[fields]]
+name = "EmoteText1"
+type = "uint32"
+description = "Male, with target, shown to others"
+
+[[fields]]
+name = "EmoteText2"
+type = "uint32"
+description = "Male, with target, shown to target"
+
+[[fields]]
+name = "EmoteText3"
+type = "uint32"
+description = "Male, with target, shown to sender"
+
+[[fields]]
+name = "EmoteText4"
+type = "uint32"
+
+[[fields]]
+name = "EmoteText5"
+type = "uint32"
+description = "Male, no target, shown to others"
+
+[[fields]]
+name = "EmoteText6"
+type = "uint32"
+
+[[fields]]
+name = "EmoteText7"
+type = "uint32"
+description = "Male, no target, shown to sender"
+
+[[fields]]
+name = "EmoteText8"
+type = "uint32"
+
+[[fields]]
+name = "EmoteText9"
+type = "uint32"
+description = "Female, with target, shown to others"
+
+[[fields]]
+name = "EmoteText10"
+type = "uint32"
+description = "Female, with target, shown to target"
+
+[[fields]]
+name = "EmoteText11"
+type = "uint32"
+
+[[fields]]
+name = "EmoteText12"
+type = "uint32"
+
+[[fields]]
+name = "EmoteText13"
+type = "uint32"
+description = "Female, no target, shown to others"
+
+[[fields]]
+name = "EmoteText14"
+type = "uint32"
+
+[[fields]]
+name = "EmoteText15"
+type = "uint32"
+
+[[fields]]
+name = "EmoteText16"
+type = "uint32"

@@ -1,0 +1,21 @@
+[table]
+name = "GlyphSlot"
+build = "3.3.5a"
+record_size = 12
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Type"
+type = "enum"
+enum = "GlyphSlotType"
+
+[[fields]]
+name = "Tooltip"
+type = "uint32"
+
+[enums.GlyphSlotType]
+0 = "Major"
+1 = "Minor"

@@ -1,0 +1,64 @@
+[table]
+name = "SpellMissile"
+build = "3.3.5a"
+record_size = 60
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "int32"
+
+[[fields]]
+name = "DefaultPitchMin"
+type = "float32"
+
+[[fields]]
+name = "DefaultPitchMax"
+type = "float32"
+
+[[fields]]
+name = "DefaultSpeedMin"
+type = "float32"
+
+[[fields]]
+name = "DefaultSpeedMax"
+type = "float32"
+
+[[fields]]
+name = "RandomizeFacingMin"
+type = "float32"
+
+[[fields]]
+name = "RandomizeFacingMax"
+type = "float32"
+
+[[fields]]
+name = "RandomizePitchMin"
+type = "float32"
+
+[[fields]]
+name = "RandomizePitchMax"
+type = "float32"
+
+[[fields]]
+name = "RandomizeSpeedMin"
+type = "float32"
+
+[[fields]]
+name = "RandomizeSpeedMax"
+type = "float32"
+
+[[fields]]
+name = "Gravity"
+type = "float32"
+
+[[fields]]
+name = "MaxDuration"
+type = "float32"
+
+[[fields]]
+name = "CollisionRadius"
+type = "float32"

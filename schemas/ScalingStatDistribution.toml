@@ -1,0 +1,92 @@
+[table]
+name = "ScalingStatDistribution"
+build = "3.3.5a"
+record_size = 88
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "StatID1"
+type = "int32"
+
+[[fields]]
+name = "StatID2"
+type = "int32"
+
+[[fields]]
+name = "StatID3"
+type = "int32"
+
+[[fields]]
+name = "StatID4"
+type = "int32"
+
+[[fields]]
+name = "StatID5"
+type = "int32"
+
+[[fields]]
+name = "StatID6"
+type = "int32"
+
+[[fields]]
+name = "StatID7"
+type = "int32"
+
+[[fields]]
+name = "StatID8"
+type = "int32"
+
+[[fields]]
+name = "StatID9"
+type = "int32"
+
+[[fields]]
+name = "StatID10"
+type = "int32"
+
+[[fields]]
+name = "Bonus1"
+type = "int32"
+
+[[fields]]
+name = "Bonus2"
+type = "int32"
+
+[[fields]]
+name = "Bonus3"
+type = "int32"
+
+[[fields]]
+name = "Bonus4"
+type = "int32"
+
+[[fields]]
+name = "Bonus5"
+type = "int32"
+
+[[fields]]
+name = "Bonus6"
+type = "int32"
+
+[[fields]]
+name = "Bonus7"
+type = "int32"
+
+[[fields]]
+name = "Bonus8"
+type = "int32"
+
+[[fields]]
+name = "Bonus9"
+type = "int32"
+
+[[fields]]
+name = "Bonus10"
+type = "int32"
+
+[[fields]]
+name = "MaxLevel"
+type = "uint32"

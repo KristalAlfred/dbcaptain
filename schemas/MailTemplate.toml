@@ -1,0 +1,18 @@
+[table]
+name = "MailTemplate"
+build = "3.3.5a"
+record_size = 140
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Subject"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Body"
+type = "locale_string"
+locales = 9

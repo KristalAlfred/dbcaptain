@@ -1,0 +1,25 @@
+[table]
+name = "Stationery"
+build = "3.3.5a"
+record_size = 16
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ItemID"
+type = "uint32"
+
+[[fields]]
+name = "Texture"
+type = "string_ref"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+enum = "StationeryFlags"
+
+[enums.StationeryFlags]
+1 = "Default"
+2 = "BlizzardOnly"

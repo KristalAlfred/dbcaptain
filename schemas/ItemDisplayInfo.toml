@@ -1,0 +1,104 @@
+[table]
+name = "ItemDisplayInfo"
+build = "3.3.5a"
+record_size = 100
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ModelName1"
+type = "string_ref"
+
+[[fields]]
+name = "ModelName2"
+type = "string_ref"
+
+[[fields]]
+name = "ModelTexture1"
+type = "string_ref"
+
+[[fields]]
+name = "ModelTexture2"
+type = "string_ref"
+
+[[fields]]
+name = "Icon1"
+type = "string_ref"
+
+[[fields]]
+name = "Icon2"
+type = "string_ref"
+
+[[fields]]
+name = "GeosetGroup1"
+type = "uint32"
+
+[[fields]]
+name = "GeosetGroup2"
+type = "uint32"
+
+[[fields]]
+name = "GeosetGroup3"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "SpellVisualID"
+type = "uint32"
+
+[[fields]]
+name = "GroupSoundIndex"
+type = "uint32"
+
+[[fields]]
+name = "HelmetGeosetVisMale"
+type = "uint32"
+
+[[fields]]
+name = "HelmetGeosetVisFemale"
+type = "uint32"
+
+[[fields]]
+name = "Texture1"
+type = "string_ref"
+
+[[fields]]
+name = "Texture2"
+type = "string_ref"
+
+[[fields]]
+name = "Texture3"
+type = "string_ref"
+
+[[fields]]
+name = "Texture4"
+type = "string_ref"
+
+[[fields]]
+name = "Texture5"
+type = "string_ref"
+
+[[fields]]
+name = "Texture6"
+type = "string_ref"
+
+[[fields]]
+name = "Texture7"
+type = "string_ref"
+
+[[fields]]
+name = "Texture8"
+type = "string_ref"
+
+[[fields]]
+name = "ItemVisual"
+type = "uint32"
+
+[[fields]]
+name = "ParticleColorID"
+type = "uint32"

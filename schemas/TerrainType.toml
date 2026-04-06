@@ -1,0 +1,28 @@
+[table]
+name = "TerrainType"
+build = "3.3.5a"
+record_size = 24
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "TerrainDesc"
+type = "string_ref"
+
+[[fields]]
+name = "FootstepSprayRun"
+type = "uint32"
+
+[[fields]]
+name = "FootstepSprayWalk"
+type = "uint32"
+
+[[fields]]
+name = "Sound"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"

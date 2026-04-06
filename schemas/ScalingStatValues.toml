@@ -1,0 +1,100 @@
+[table]
+name = "ScalingStatValues"
+build = "3.3.5a"
+record_size = 96
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "CharLevel"
+type = "uint32"
+
+[[fields]]
+name = "ShoulderBudget"
+type = "uint32"
+
+[[fields]]
+name = "TrinketBudget"
+type = "uint32"
+
+[[fields]]
+name = "WeaponBudget1H"
+type = "uint32"
+
+[[fields]]
+name = "RangedBudget"
+type = "uint32"
+
+[[fields]]
+name = "ClothShoulderArmor"
+type = "uint32"
+
+[[fields]]
+name = "LeatherShoulderArmor"
+type = "uint32"
+
+[[fields]]
+name = "MailShoulderArmor"
+type = "uint32"
+
+[[fields]]
+name = "PlateShoulderArmor"
+type = "uint32"
+
+[[fields]]
+name = "WeaponDPS1H"
+type = "uint32"
+
+[[fields]]
+name = "WeaponDPS2H"
+type = "uint32"
+
+[[fields]]
+name = "SpellcasterDPS1H"
+type = "uint32"
+
+[[fields]]
+name = "SpellcasterDPS2H"
+type = "uint32"
+
+[[fields]]
+name = "RangedDPS"
+type = "uint32"
+
+[[fields]]
+name = "WandDPS"
+type = "uint32"
+
+[[fields]]
+name = "SpellPower"
+type = "uint32"
+
+[[fields]]
+name = "PrimaryBudget"
+type = "uint32"
+
+[[fields]]
+name = "TertiaryBudget"
+type = "uint32"
+
+[[fields]]
+name = "ClothCloakArmor"
+type = "uint32"
+
+[[fields]]
+name = "ClothChestArmor"
+type = "uint32"
+
+[[fields]]
+name = "LeatherChestArmor"
+type = "uint32"
+
+[[fields]]
+name = "MailChestArmor"
+type = "uint32"
+
+[[fields]]
+name = "PlateChestArmor"
+type = "uint32"

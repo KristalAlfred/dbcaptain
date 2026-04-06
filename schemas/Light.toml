@@ -1,0 +1,64 @@
+[table]
+name = "Light"
+build = "3.3.5a"
+record_size = 60
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ContinentID"
+type = "uint32"
+
+[[fields]]
+name = "X"
+type = "float32"
+
+[[fields]]
+name = "Y"
+type = "float32"
+
+[[fields]]
+name = "Z"
+type = "float32"
+
+[[fields]]
+name = "FalloffStart"
+type = "float32"
+
+[[fields]]
+name = "FalloffEnd"
+type = "float32"
+
+[[fields]]
+name = "LightParamsClearID"
+type = "uint32"
+
+[[fields]]
+name = "LightParamsClearWaterID"
+type = "uint32"
+
+[[fields]]
+name = "LightParamsStormID"
+type = "uint32"
+
+[[fields]]
+name = "LightParamsStormWaterID"
+type = "uint32"
+
+[[fields]]
+name = "LightParamsDeathID"
+type = "uint32"
+
+[[fields]]
+name = "LightParamsUnk1ID"
+type = "uint32"
+
+[[fields]]
+name = "LightParamsUnk2ID"
+type = "uint32"
+
+[[fields]]
+name = "LightParamsUnk3ID"
+type = "uint32"

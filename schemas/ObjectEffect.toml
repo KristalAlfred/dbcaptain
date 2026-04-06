@@ -1,0 +1,52 @@
+[table]
+name = "ObjectEffect"
+build = "3.3.5a"
+record_size = 48
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"
+
+[[fields]]
+name = "ObjectEffectGroupID"
+type = "uint32"
+
+[[fields]]
+name = "TriggerType"
+type = "flags"
+
+[[fields]]
+name = "EventType"
+type = "bool32"
+
+[[fields]]
+name = "EffectRecType"
+type = "uint32"
+
+[[fields]]
+name = "EffectRecID"
+type = "uint32"
+
+[[fields]]
+name = "Attachment"
+type = "int32"
+
+[[fields]]
+name = "OffsetX"
+type = "float32"
+
+[[fields]]
+name = "OffsetY"
+type = "float32"
+
+[[fields]]
+name = "OffsetZ"
+type = "float32"
+
+[[fields]]
+name = "ObjectEffectModifierID"
+type = "uint32"

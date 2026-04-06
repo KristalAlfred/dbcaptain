@@ -1,0 +1,24 @@
+[table]
+name = "GemProperties"
+build = "3.3.5a"
+record_size = 20
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "EnchantID"
+type = "uint32"
+
+[[fields]]
+name = "MaxCountInventory"
+type = "uint32"
+
+[[fields]]
+name = "MaxCountItem"
+type = "uint32"
+
+[[fields]]
+name = "Type"
+type = "flags"

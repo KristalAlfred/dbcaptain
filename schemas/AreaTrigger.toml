@@ -1,0 +1,45 @@
+[table]
+name = "AreaTrigger"
+build = "3.3.5a"
+record_size = 40
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "X"
+type = "float32"
+
+[[fields]]
+name = "Y"
+type = "float32"
+
+[[fields]]
+name = "Z"
+type = "float32"
+
+[[fields]]
+name = "Radius"
+type = "float32"
+description = "Sphere radius when > 0; otherwise uses box dimensions"
+
+[[fields]]
+name = "BoxLength"
+type = "float32"
+
+[[fields]]
+name = "BoxWidth"
+type = "float32"
+
+[[fields]]
+name = "BoxHeight"
+type = "float32"
+
+[[fields]]
+name = "BoxOrientation"
+type = "float32"

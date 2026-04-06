@@ -1,0 +1,21 @@
+[table]
+name = "FactionGroup"
+build = "3.3.5a"
+record_size = 80
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MaskID"
+type = "uint32"
+
+[[fields]]
+name = "InternalName"
+type = "string_ref"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9

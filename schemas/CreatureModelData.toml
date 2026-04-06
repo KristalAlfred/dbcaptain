@@ -1,0 +1,116 @@
+[table]
+name = "CreatureModelData"
+build = "3.3.5a"
+record_size = 112
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "ModelPath"
+type = "string_ref"
+
+[[fields]]
+name = "SizeClass"
+type = "uint32"
+
+[[fields]]
+name = "ModelScale"
+type = "float32"
+
+[[fields]]
+name = "BloodLevel"
+type = "uint32"
+
+[[fields]]
+name = "Footprint"
+type = "uint32"
+
+[[fields]]
+name = "FootprintTextureLength"
+type = "float32"
+
+[[fields]]
+name = "FootprintTextureWidth"
+type = "float32"
+
+[[fields]]
+name = "FootprintParticleScale"
+type = "float32"
+
+[[fields]]
+name = "FoleyMaterialID"
+type = "uint32"
+
+[[fields]]
+name = "FootstepShakeSize"
+type = "uint32"
+
+[[fields]]
+name = "DeathThudShakeSize"
+type = "uint32"
+
+[[fields]]
+name = "SoundData"
+type = "uint32"
+
+[[fields]]
+name = "CollisionWidth"
+type = "float32"
+
+[[fields]]
+name = "CollisionHeight"
+type = "float32"
+
+[[fields]]
+name = "MountHeight"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMinX"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMinY"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMinZ"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMaxX"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMaxY"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMaxZ"
+type = "float32"
+
+[[fields]]
+name = "WorldEffectScale"
+type = "float32"
+
+[[fields]]
+name = "AttachedEffectScale"
+type = "float32"
+
+[[fields]]
+name = "MissileCollisionRadius"
+type = "float32"
+
+[[fields]]
+name = "MissileCollisionPush"
+type = "float32"
+
+[[fields]]
+name = "MissileCollisionRaise"
+type = "float32"

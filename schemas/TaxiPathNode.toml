@@ -1,0 +1,40 @@
+[table]
+name = "TaxiPathNode"
+build = "3.3.5a"
+record_size = 36
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "PathID"
+type = "uint32"
+
+[[fields]]
+name = "NodeIndex"
+type = "uint32"
+
+[[fields]]
+name = "ContinentID"
+type = "uint32"
+
+[[fields]]
+name = "LocX"
+type = "float32"
+
+[[fields]]
+name = "LocY"
+type = "float32"
+
+[[fields]]
+name = "LocZ"
+type = "float32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "Delay"
+type = "uint32"

@@ -1,0 +1,48 @@
+[table]
+name = "QuestXP"
+build = "3.3.5a"
+record_size = 44
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty1"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty2"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty3"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty4"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty5"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty6"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty7"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty8"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty9"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty10"
+type = "uint32"

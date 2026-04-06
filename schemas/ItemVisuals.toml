@@ -1,0 +1,28 @@
+[table]
+name = "ItemVisuals"
+build = "3.3.5a"
+record_size = 24
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "VisualEffect1"
+type = "uint32"
+
+[[fields]]
+name = "VisualEffect2"
+type = "uint32"
+
+[[fields]]
+name = "VisualEffect3"
+type = "uint32"
+
+[[fields]]
+name = "VisualEffect4"
+type = "uint32"
+
+[[fields]]
+name = "VisualEffect5"
+type = "uint32"

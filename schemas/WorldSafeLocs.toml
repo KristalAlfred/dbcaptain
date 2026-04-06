@@ -1,0 +1,29 @@
+[table]
+name = "WorldSafeLocs"
+build = "3.3.5a"
+record_size = 88
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "X"
+type = "float32"
+
+[[fields]]
+name = "Y"
+type = "float32"
+
+[[fields]]
+name = "Z"
+type = "float32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9

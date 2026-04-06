@@ -1,0 +1,30 @@
+[table]
+name = "TotemCategory"
+build = "3.3.5a"
+record_size = 80
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "CategoryType"
+type = "enum"
+enum = "TotemCategoryType"
+
+[[fields]]
+name = "CategoryMask"
+type = "flags"
+
+[enums.TotemCategoryType]
+1 = "Totem"
+2 = "Rod"
+3 = "Pick"
+4 = "Stone"
+5 = "Hammer"
+6 = "Spanner"

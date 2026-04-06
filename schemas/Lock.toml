@@ -1,0 +1,172 @@
+[table]
+name = "Lock"
+build = "3.3.5a"
+record_size = 132
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Type1"
+type = "enum"
+enum = "LockInteractionType"
+
+[[fields]]
+name = "Type2"
+type = "enum"
+enum = "LockInteractionType"
+
+[[fields]]
+name = "Type3"
+type = "enum"
+enum = "LockInteractionType"
+
+[[fields]]
+name = "Type4"
+type = "enum"
+enum = "LockInteractionType"
+
+[[fields]]
+name = "Type5"
+type = "enum"
+enum = "LockInteractionType"
+
+[[fields]]
+name = "Type6"
+type = "enum"
+enum = "LockInteractionType"
+
+[[fields]]
+name = "Type7"
+type = "enum"
+enum = "LockInteractionType"
+
+[[fields]]
+name = "Type8"
+type = "enum"
+enum = "LockInteractionType"
+
+[[fields]]
+name = "Index1"
+type = "uint32"
+description = "Item ID (Type=Item) or LockType ID (Type=LockType)"
+
+[[fields]]
+name = "Index2"
+type = "uint32"
+description = "Item ID (Type=Item) or LockType ID (Type=LockType)"
+
+[[fields]]
+name = "Index3"
+type = "uint32"
+description = "Item ID (Type=Item) or LockType ID (Type=LockType)"
+
+[[fields]]
+name = "Index4"
+type = "uint32"
+description = "Item ID (Type=Item) or LockType ID (Type=LockType)"
+
+[[fields]]
+name = "Index5"
+type = "uint32"
+description = "Item ID (Type=Item) or LockType ID (Type=LockType)"
+
+[[fields]]
+name = "Index6"
+type = "uint32"
+description = "Item ID (Type=Item) or LockType ID (Type=LockType)"
+
+[[fields]]
+name = "Index7"
+type = "uint32"
+description = "Item ID (Type=Item) or LockType ID (Type=LockType)"
+
+[[fields]]
+name = "Index8"
+type = "uint32"
+description = "Item ID (Type=Item) or LockType ID (Type=LockType)"
+
+[[fields]]
+name = "Skill1"
+type = "uint32"
+
+[[fields]]
+name = "Skill2"
+type = "uint32"
+
+[[fields]]
+name = "Skill3"
+type = "uint32"
+
+[[fields]]
+name = "Skill4"
+type = "uint32"
+
+[[fields]]
+name = "Skill5"
+type = "uint32"
+
+[[fields]]
+name = "Skill6"
+type = "uint32"
+
+[[fields]]
+name = "Skill7"
+type = "uint32"
+
+[[fields]]
+name = "Skill8"
+type = "uint32"
+
+[[fields]]
+name = "Action1"
+type = "enum"
+enum = "LockAction"
+
+[[fields]]
+name = "Action2"
+type = "enum"
+enum = "LockAction"
+
+[[fields]]
+name = "Action3"
+type = "enum"
+enum = "LockAction"
+
+[[fields]]
+name = "Action4"
+type = "enum"
+enum = "LockAction"
+
+[[fields]]
+name = "Action5"
+type = "enum"
+enum = "LockAction"
+
+[[fields]]
+name = "Action6"
+type = "enum"
+enum = "LockAction"
+
+[[fields]]
+name = "Action7"
+type = "enum"
+enum = "LockAction"
+
+[[fields]]
+name = "Action8"
+type = "enum"
+enum = "LockAction"
+
+[enums.LockInteractionType]
+0 = "None"
+1 = "Item"
+2 = "LockType"
+
+[enums.LockAction]
+0 = "Open"
+1 = "OpenAndUnlock"
+2 = "Close"
+3 = "Destroy"
+4 = "Rebuild"

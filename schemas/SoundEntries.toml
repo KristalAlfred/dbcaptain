@@ -1,0 +1,124 @@
+[table]
+name = "SoundEntries"
+build = "3.3.5a"
+record_size = 120
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SoundType"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"
+
+[[fields]]
+name = "File1"
+type = "string_ref"
+
+[[fields]]
+name = "File2"
+type = "string_ref"
+
+[[fields]]
+name = "File3"
+type = "string_ref"
+
+[[fields]]
+name = "File4"
+type = "string_ref"
+
+[[fields]]
+name = "File5"
+type = "string_ref"
+
+[[fields]]
+name = "File6"
+type = "string_ref"
+
+[[fields]]
+name = "File7"
+type = "string_ref"
+
+[[fields]]
+name = "File8"
+type = "string_ref"
+
+[[fields]]
+name = "File9"
+type = "string_ref"
+
+[[fields]]
+name = "File10"
+type = "string_ref"
+
+[[fields]]
+name = "Freq1"
+type = "uint32"
+
+[[fields]]
+name = "Freq2"
+type = "uint32"
+
+[[fields]]
+name = "Freq3"
+type = "uint32"
+
+[[fields]]
+name = "Freq4"
+type = "uint32"
+
+[[fields]]
+name = "Freq5"
+type = "uint32"
+
+[[fields]]
+name = "Freq6"
+type = "uint32"
+
+[[fields]]
+name = "Freq7"
+type = "uint32"
+
+[[fields]]
+name = "Freq8"
+type = "uint32"
+
+[[fields]]
+name = "Freq9"
+type = "uint32"
+
+[[fields]]
+name = "Freq10"
+type = "uint32"
+
+[[fields]]
+name = "DirectoryBase"
+type = "string_ref"
+
+[[fields]]
+name = "VolumeFloat"
+type = "float32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "MinDistance"
+type = "float32"
+
+[[fields]]
+name = "DistanceCutoff"
+type = "float32"
+
+[[fields]]
+name = "EAXDef"
+type = "uint32"
+
+[[fields]]
+name = "SoundEntriesAdvancedID"
+type = "uint32"

@@ -1,0 +1,94 @@
+[table]
+name = "AreaPOI"
+build = "3.3.5a"
+record_size = 216
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Importance"
+type = "uint32"
+
+[[fields]]
+name = "NormalIcon"
+type = "uint32"
+
+[[fields]]
+name = "NormalIcon50"
+type = "uint32"
+
+[[fields]]
+name = "NormalIcon0"
+type = "uint32"
+
+[[fields]]
+name = "HordeIcon"
+type = "uint32"
+
+[[fields]]
+name = "HordeIcon50"
+type = "uint32"
+
+[[fields]]
+name = "HordeIcon0"
+type = "uint32"
+
+[[fields]]
+name = "AllianceIcon"
+type = "uint32"
+
+[[fields]]
+name = "AllianceIcon50"
+type = "uint32"
+
+[[fields]]
+name = "AllianceIcon0"
+type = "uint32"
+
+[[fields]]
+name = "FactionID"
+type = "uint32"
+
+[[fields]]
+name = "X"
+type = "float32"
+
+[[fields]]
+name = "Y"
+type = "float32"
+
+[[fields]]
+name = "Z"
+type = "float32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "AreaTableID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Description"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "WorldState"
+type = "uint32"
+
+[[fields]]
+name = "WorldMapLink"
+type = "uint32"

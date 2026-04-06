@@ -1,0 +1,26 @@
+[table]
+name = "CharTitles"
+build = "3.3.5a"
+record_size = 148
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Unknown"
+type = "uint32"
+
+[[fields]]
+name = "Male"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Female"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "TitleMaskID"
+type = "uint32"

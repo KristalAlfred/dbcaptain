@@ -1,0 +1,68 @@
+[table]
+name = "ItemExtendedCost"
+build = "3.3.5a"
+record_size = 64
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "HonorPoints"
+type = "uint32"
+
+[[fields]]
+name = "ArenaPoints"
+type = "uint32"
+
+[[fields]]
+name = "ArenaSlot"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemID_1"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemID_2"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemID_3"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemID_4"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemID_5"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemCount_1"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemCount_2"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemCount_3"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemCount_4"
+type = "uint32"
+
+[[fields]]
+name = "RequiredItemCount_5"
+type = "uint32"
+
+[[fields]]
+name = "RequiredPersonalArenaRating"
+type = "uint32"
+
+[[fields]]
+name = "PurchaseGroupID"
+type = "uint32"

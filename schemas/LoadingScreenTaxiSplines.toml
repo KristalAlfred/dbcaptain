@@ -1,0 +1,80 @@
+[table]
+name = "LoadingScreenTaxiSplines"
+build = "3.3.5a"
+record_size = 76
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "PathID"
+type = "uint32"
+
+[[fields]]
+name = "LocX1"
+type = "float32"
+
+[[fields]]
+name = "LocX2"
+type = "float32"
+
+[[fields]]
+name = "LocX3"
+type = "float32"
+
+[[fields]]
+name = "LocX4"
+type = "float32"
+
+[[fields]]
+name = "LocX5"
+type = "float32"
+
+[[fields]]
+name = "LocX6"
+type = "float32"
+
+[[fields]]
+name = "LocX7"
+type = "float32"
+
+[[fields]]
+name = "LocX8"
+type = "float32"
+
+[[fields]]
+name = "LocY1"
+type = "float32"
+
+[[fields]]
+name = "LocY2"
+type = "float32"
+
+[[fields]]
+name = "LocY3"
+type = "float32"
+
+[[fields]]
+name = "LocY4"
+type = "float32"
+
+[[fields]]
+name = "LocY5"
+type = "float32"
+
+[[fields]]
+name = "LocY6"
+type = "float32"
+
+[[fields]]
+name = "LocY7"
+type = "float32"
+
+[[fields]]
+name = "LocY8"
+type = "float32"
+
+[[fields]]
+name = "LegIndex"
+type = "uint32"

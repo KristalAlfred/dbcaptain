@@ -1,0 +1,22 @@
+[table]
+name = "CurrencyCategory"
+build = "3.3.5a"
+record_size = 76
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+
+[flags.Flags]
+0x01 = "SortLast"
+0x02 = "PlayerItemAssignment"
+0x04 = "Hidden"
+0x08 = "Virtual"

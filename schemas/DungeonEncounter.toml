@@ -1,0 +1,33 @@
+[table]
+name = "DungeonEncounter"
+build = "3.3.5a"
+record_size = 92
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "DifficultyID"
+type = "uint32"
+
+[[fields]]
+name = "OrderIndex"
+type = "int32"
+
+[[fields]]
+name = "Bit"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "SpellIconID"
+type = "uint32"

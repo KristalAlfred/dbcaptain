@@ -1,0 +1,186 @@
+[table]
+name = "SpellChainEffects"
+build = "3.3.5a"
+record_size = 180
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "AvgSegLen"
+type = "float32"
+
+[[fields]]
+name = "Width"
+type = "float32"
+
+[[fields]]
+name = "NoiseScale"
+type = "float32"
+
+[[fields]]
+name = "TexCoordScale"
+type = "float32"
+
+[[fields]]
+name = "SegDuration"
+type = "uint32"
+
+[[fields]]
+name = "SegDelay"
+type = "uint32"
+
+[[fields]]
+name = "Texture"
+type = "string_ref"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "JointCount"
+type = "uint32"
+
+[[fields]]
+name = "JointOffsetRadius"
+type = "float32"
+
+[[fields]]
+name = "JointsPerMinorJoint"
+type = "uint32"
+
+[[fields]]
+name = "MinorJointsPerMajorJoint"
+type = "uint32"
+
+[[fields]]
+name = "MinorJointScale"
+type = "float32"
+
+[[fields]]
+name = "MajorJointScale"
+type = "float32"
+
+[[fields]]
+name = "JointMoveSpeed"
+type = "float32"
+
+[[fields]]
+name = "JointSmoothness"
+type = "float32"
+
+[[fields]]
+name = "MinDurationBetweenJointJumps"
+type = "float32"
+
+[[fields]]
+name = "MaxDurationBetweenJointJumps"
+type = "float32"
+
+[[fields]]
+name = "WaveHeight"
+type = "float32"
+
+[[fields]]
+name = "WaveFreq"
+type = "float32"
+
+[[fields]]
+name = "WaveSpeed"
+type = "float32"
+
+[[fields]]
+name = "MinWaveAngle"
+type = "float32"
+
+[[fields]]
+name = "MaxWaveAngle"
+type = "float32"
+
+[[fields]]
+name = "MinWaveSpin"
+type = "float32"
+
+[[fields]]
+name = "MaxWaveSpin"
+type = "float32"
+
+[[fields]]
+name = "ArcHeight"
+type = "float32"
+
+[[fields]]
+name = "MinArcAngle"
+type = "float32"
+
+[[fields]]
+name = "MaxArcAngle"
+type = "float32"
+
+[[fields]]
+name = "MinArcSpin"
+type = "float32"
+
+[[fields]]
+name = "MaxArcSpin"
+type = "float32"
+
+[[fields]]
+name = "DelayBetweenEffects"
+type = "float32"
+
+[[fields]]
+name = "MinFlickerOnDuration"
+type = "float32"
+
+[[fields]]
+name = "MaxFlickerOnDuration"
+type = "float32"
+
+[[fields]]
+name = "MinFlickerOffDuration"
+type = "float32"
+
+[[fields]]
+name = "MaxFlickerOffDuration"
+type = "float32"
+
+[[fields]]
+name = "PulseSpeed"
+type = "float32"
+
+[[fields]]
+name = "PulseOnLength"
+type = "float32"
+
+[[fields]]
+name = "PulseFadeLength"
+type = "float32"
+
+# Alpha, Red, Green, Blue are packed into a single 4-byte word (one byte each)
+[[fields]]
+name = "Color"
+type = "uint32"
+
+# BlendMode occupies its own 4-byte slot despite being a byte-sized enum
+[[fields]]
+name = "BlendMode"
+type = "uint32"
+
+[[fields]]
+name = "Combo"
+type = "string_ref"
+
+[[fields]]
+name = "RenderLayer"
+type = "uint32"
+
+[[fields]]
+name = "TextureLength"
+type = "float32"
+
+[[fields]]
+name = "WavePhase"
+type = "float32"

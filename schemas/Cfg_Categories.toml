@@ -1,0 +1,25 @@
+[table]
+name = "Cfg_Categories"
+build = "3.3.5a"
+record_size = 84
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "LocaleMask"
+type = "uint32"
+
+[[fields]]
+name = "CharsetMask"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9

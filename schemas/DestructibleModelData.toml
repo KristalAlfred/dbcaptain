@@ -1,0 +1,80 @@
+[table]
+name = "DestructibleModelData"
+build = "3.3.5a"
+record_size = 76
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "State0Wmo"
+type = "uint32"
+
+[[fields]]
+name = "State0DestructionDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State0ImpactEffectDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State0AmbientDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State1Wmo"
+type = "uint32"
+
+[[fields]]
+name = "State1DestructionDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State1ImpactEffectDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State1AmbientDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State2Wmo"
+type = "uint32"
+
+[[fields]]
+name = "State2DestructionDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State2ImpactEffectDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State2AmbientDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State3Wmo"
+type = "uint32"
+
+[[fields]]
+name = "State3DestructionDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State3ImpactEffectDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "State3AmbientDoodadSet"
+type = "uint32"
+
+[[fields]]
+name = "Field17"
+type = "uint32"
+
+[[fields]]
+name = "Field18"
+type = "uint32"

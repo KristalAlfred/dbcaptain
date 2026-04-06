@@ -1,0 +1,61 @@
+[table]
+name = "ChrClasses"
+build = "3.3.5a"
+record_size = 240
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Unknown"
+type = "uint32"
+
+[[fields]]
+name = "PowerType"
+type = "enum"
+enum = "PowerType"
+
+[[fields]]
+name = "PetNameToken"
+type = "string_ref"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+
+[[fields]]
+name = "NameFemale"
+type = "locale_string"
+
+[[fields]]
+name = "NameMale"
+type = "locale_string"
+
+[[fields]]
+name = "FileName"
+type = "string_ref"
+
+[[fields]]
+name = "SpellClassSet"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "CameraID"
+type = "uint32"
+
+[[fields]]
+name = "RequiredExpansion"
+type = "uint32"
+
+[enums.PowerType]
+0 = "Mana"
+1 = "Rage"
+2 = "Focus"
+3 = "Energy"
+4 = "Happiness"
+6 = "Runes"

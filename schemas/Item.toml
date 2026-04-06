@@ -1,0 +1,98 @@
+[table]
+name = "Item"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ClassID"
+type = "enum"
+enum = "ItemClass"
+
+[[fields]]
+name = "SubClassID"
+type = "uint32"
+
+[[fields]]
+name = "SoundOverrideSubclass"
+type = "int32"
+
+[[fields]]
+name = "Material"
+type = "int32"
+
+[[fields]]
+name = "DisplayInfoID"
+type = "uint32"
+
+[[fields]]
+name = "InventoryType"
+type = "enum"
+enum = "InventoryType"
+
+[[fields]]
+name = "SheatheType"
+type = "enum"
+enum = "SheatheType"
+
+[enums.ItemClass]
+0 = "Consumable"
+1 = "Container"
+2 = "Weapon"
+3 = "Gem"
+4 = "Armor"
+5 = "Reagent"
+6 = "Projectile"
+7 = "TradeGoods"
+8 = "Generic"
+9 = "Recipe"
+10 = "Money"
+11 = "Quiver"
+12 = "Quest"
+13 = "Key"
+14 = "Permanent"
+15 = "Miscellaneous"
+16 = "Glyph"
+
+[enums.InventoryType]
+0 = "NonEquip"
+1 = "Head"
+2 = "Neck"
+3 = "Shoulders"
+4 = "Body"
+5 = "Chest"
+6 = "Waist"
+7 = "Legs"
+8 = "Feet"
+9 = "Wrists"
+10 = "Hands"
+11 = "Finger"
+12 = "Trinket"
+13 = "Weapon"
+14 = "Shield"
+15 = "Ranged"
+16 = "Back"
+17 = "TwoHandWeapon"
+18 = "Bag"
+19 = "Tabard"
+20 = "Robe"
+21 = "MainHand"
+22 = "OffHand"
+23 = "Holdable"
+24 = "Ammo"
+25 = "Thrown"
+26 = "RangedRight"
+27 = "QuiverBag"
+28 = "Relic"
+
+[enums.SheatheType]
+0 = "None"
+1 = "TwoHandedWeapon"
+2 = "Staff"
+3 = "OneHanded"
+4 = "Shield"
+5 = "EnchanterRod"
+6 = "OffHand"

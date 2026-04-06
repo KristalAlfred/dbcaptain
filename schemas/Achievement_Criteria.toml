@@ -1,0 +1,65 @@
+[table]
+name = "Achievement_Criteria"
+build = "3.3.5a"
+record_size = 124
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "AchievementID"
+type = "uint32"
+
+[[fields]]
+name = "Type"
+type = "uint32"
+
+[[fields]]
+name = "ReqAssetID"
+type = "uint32"
+
+[[fields]]
+name = "ReqAmount"
+type = "uint32"
+
+[[fields]]
+name = "StartEvent"
+type = "uint32"
+
+[[fields]]
+name = "StartAssetID"
+type = "uint32"
+
+[[fields]]
+name = "FailEvent"
+type = "uint32"
+
+[[fields]]
+name = "FailAssetID"
+type = "uint32"
+
+[[fields]]
+name = "Description"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "TimerStartEvent"
+type = "uint32"
+
+[[fields]]
+name = "TimerAssetID"
+type = "uint32"
+
+[[fields]]
+name = "TimerTime"
+type = "uint32"
+
+[[fields]]
+name = "OrderInUI"
+type = "uint32"

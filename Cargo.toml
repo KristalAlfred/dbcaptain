@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/dbcaptain",
+    "crates/dbc-core",
+    "crates/dbc-schema",
+]

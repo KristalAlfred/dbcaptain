@@ -1,0 +1,21 @@
+[table]
+name = "GMSurveyAnswers"
+build = "3.3.5a"
+record_size = 80
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SortIndex"
+type = "uint32"
+
+[[fields]]
+name = "GMSurveyQuestionID"
+type = "uint32"
+
+[[fields]]
+name = "Answer"
+type = "locale_string"
+locales = 9

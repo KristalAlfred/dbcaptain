@@ -1,0 +1,48 @@
+[table]
+name = "TransportPhysics"
+build = "3.3.5a"
+record_size = 44
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "WaveAmp"
+type = "float32"
+
+[[fields]]
+name = "WaveTimeScale"
+type = "float32"
+
+[[fields]]
+name = "RollAmp"
+type = "float32"
+
+[[fields]]
+name = "RollTimeScale"
+type = "float32"
+
+[[fields]]
+name = "PitchAmp"
+type = "float32"
+
+[[fields]]
+name = "PitchTimeScale"
+type = "float32"
+
+[[fields]]
+name = "MaxBank"
+type = "float32"
+
+[[fields]]
+name = "MaxBankTurnSpeed"
+type = "float32"
+
+[[fields]]
+name = "SpeedDampThresh"
+type = "float32"
+
+[[fields]]
+name = "SpeedDamp"
+type = "float32"

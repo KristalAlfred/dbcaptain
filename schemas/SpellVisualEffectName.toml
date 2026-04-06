@@ -1,0 +1,32 @@
+[table]
+name = "SpellVisualEffectName"
+build = "3.3.5a"
+record_size = 28
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"
+
+[[fields]]
+name = "FileName"
+type = "string_ref"
+
+[[fields]]
+name = "AreaEffectSize"
+type = "float32"
+
+[[fields]]
+name = "Scale"
+type = "float32"
+
+[[fields]]
+name = "MinAllowedScale"
+type = "float32"
+
+[[fields]]
+name = "MaxAllowedScale"
+type = "float32"

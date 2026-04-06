@@ -1,0 +1,45 @@
+[table]
+name = "ItemPurchaseGroup"
+build = "3.3.5a"
+record_size = 104
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ItemID1"
+type = "uint32"
+
+[[fields]]
+name = "ItemID2"
+type = "uint32"
+
+[[fields]]
+name = "ItemID3"
+type = "uint32"
+
+[[fields]]
+name = "ItemID4"
+type = "uint32"
+
+[[fields]]
+name = "ItemID5"
+type = "uint32"
+
+[[fields]]
+name = "ItemID6"
+type = "uint32"
+
+[[fields]]
+name = "ItemID7"
+type = "uint32"
+
+[[fields]]
+name = "ItemID8"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9

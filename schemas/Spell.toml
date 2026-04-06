@@ -1,0 +1,706 @@
+[table]
+name = "Spell"
+build = "3.3.5a"
+record_size = 936
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Category"
+type = "uint32"
+
+[[fields]]
+name = "Dispel"
+type = "uint32"
+
+[[fields]]
+name = "Mechanic"
+type = "uint32"
+
+[[fields]]
+name = "Attributes"
+type = "flags"
+
+[[fields]]
+name = "AttributesEx"
+type = "flags"
+
+[[fields]]
+name = "AttributesEx2"
+type = "flags"
+
+[[fields]]
+name = "AttributesEx3"
+type = "flags"
+
+[[fields]]
+name = "AttributesEx4"
+type = "flags"
+
+[[fields]]
+name = "AttributesEx5"
+type = "flags"
+
+[[fields]]
+name = "AttributesEx6"
+type = "flags"
+
+[[fields]]
+name = "AttributesEx7"
+type = "flags"
+
+[[fields]]
+name = "Stances"
+type = "flags"
+description = "Shapeshifts allowed"
+
+[[fields]]
+name = "Unknown1"
+type = "uint32"
+
+[[fields]]
+name = "StancesNot"
+type = "flags"
+description = "Shapeshifts excluded"
+
+[[fields]]
+name = "Unknown2"
+type = "uint32"
+
+[[fields]]
+name = "Targets"
+type = "flags"
+
+[[fields]]
+name = "TargetCreatureType"
+type = "flags"
+
+[[fields]]
+name = "RequiresSpellFocus"
+type = "uint32"
+
+[[fields]]
+name = "FacingCasterFlags"
+type = "uint32"
+
+[[fields]]
+name = "CasterAuraState"
+type = "uint32"
+
+[[fields]]
+name = "TargetAuraState"
+type = "uint32"
+
+[[fields]]
+name = "CasterAuraStateNot"
+type = "uint32"
+
+[[fields]]
+name = "TargetAuraStateNot"
+type = "uint32"
+
+[[fields]]
+name = "CasterAuraSpell"
+type = "uint32"
+
+[[fields]]
+name = "TargetAuraSpell"
+type = "uint32"
+
+[[fields]]
+name = "ExcludeCasterAuraSpell"
+type = "uint32"
+
+[[fields]]
+name = "ExcludeTargetAuraSpell"
+type = "uint32"
+
+[[fields]]
+name = "CastingTimeIndex"
+type = "uint32"
+description = "References SpellCastTimes.ID"
+
+[[fields]]
+name = "RecoveryTime"
+type = "uint32"
+
+[[fields]]
+name = "CategoryRecoveryTime"
+type = "uint32"
+
+[[fields]]
+name = "InterruptFlags"
+type = "flags"
+
+[[fields]]
+name = "AuraInterruptFlags"
+type = "flags"
+
+[[fields]]
+name = "ChannelInterruptFlags"
+type = "flags"
+
+[[fields]]
+name = "ProcFlags"
+type = "flags"
+
+[[fields]]
+name = "ProcChance"
+type = "uint32"
+
+[[fields]]
+name = "ProcCharges"
+type = "uint32"
+
+[[fields]]
+name = "MaximumLevel"
+type = "uint32"
+
+[[fields]]
+name = "BaseLevel"
+type = "uint32"
+
+[[fields]]
+name = "SpellLevel"
+type = "uint32"
+
+[[fields]]
+name = "DurationIndex"
+type = "uint32"
+description = "References SpellDuration.ID"
+
+[[fields]]
+name = "PowerType"
+type = "uint32"
+
+[[fields]]
+name = "ManaCost"
+type = "uint32"
+
+[[fields]]
+name = "ManaCostPerLevel"
+type = "uint32"
+
+[[fields]]
+name = "ManaPerSecond"
+type = "uint32"
+
+[[fields]]
+name = "ManaPerSecondPerLevel"
+type = "uint32"
+
+[[fields]]
+name = "RangeIndex"
+type = "uint32"
+description = "References SpellRange.ID"
+
+[[fields]]
+name = "Speed"
+type = "float32"
+description = "Projectile speed"
+
+[[fields]]
+name = "ModalNextSpell"
+type = "uint32"
+
+[[fields]]
+name = "StackAmount"
+type = "uint32"
+
+[[fields]]
+name = "Totem1"
+type = "uint32"
+
+[[fields]]
+name = "Totem2"
+type = "uint32"
+
+[[fields]]
+name = "Reagent1"
+type = "int32"
+
+[[fields]]
+name = "Reagent2"
+type = "int32"
+
+[[fields]]
+name = "Reagent3"
+type = "int32"
+
+[[fields]]
+name = "Reagent4"
+type = "int32"
+
+[[fields]]
+name = "Reagent5"
+type = "int32"
+
+[[fields]]
+name = "Reagent6"
+type = "int32"
+
+[[fields]]
+name = "Reagent7"
+type = "int32"
+
+[[fields]]
+name = "Reagent8"
+type = "int32"
+
+[[fields]]
+name = "ReagentCount1"
+type = "uint32"
+
+[[fields]]
+name = "ReagentCount2"
+type = "uint32"
+
+[[fields]]
+name = "ReagentCount3"
+type = "uint32"
+
+[[fields]]
+name = "ReagentCount4"
+type = "uint32"
+
+[[fields]]
+name = "ReagentCount5"
+type = "uint32"
+
+[[fields]]
+name = "ReagentCount6"
+type = "uint32"
+
+[[fields]]
+name = "ReagentCount7"
+type = "uint32"
+
+[[fields]]
+name = "ReagentCount8"
+type = "uint32"
+
+[[fields]]
+name = "EquippedItemClass"
+type = "int32"
+
+[[fields]]
+name = "EquippedItemSubClassMask"
+type = "int32"
+
+[[fields]]
+name = "EquippedItemInventoryTypeMask"
+type = "int32"
+
+[[fields]]
+name = "Effect1"
+type = "uint32"
+
+[[fields]]
+name = "Effect2"
+type = "uint32"
+
+[[fields]]
+name = "Effect3"
+type = "uint32"
+
+[[fields]]
+name = "EffectDieSides1"
+type = "int32"
+
+[[fields]]
+name = "EffectDieSides2"
+type = "int32"
+
+[[fields]]
+name = "EffectDieSides3"
+type = "int32"
+
+[[fields]]
+name = "EffectRealPointsPerLevel1"
+type = "float32"
+
+[[fields]]
+name = "EffectRealPointsPerLevel2"
+type = "float32"
+
+[[fields]]
+name = "EffectRealPointsPerLevel3"
+type = "float32"
+
+[[fields]]
+name = "EffectBasePoints1"
+type = "int32"
+
+[[fields]]
+name = "EffectBasePoints2"
+type = "int32"
+
+[[fields]]
+name = "EffectBasePoints3"
+type = "int32"
+
+[[fields]]
+name = "EffectMechanic1"
+type = "uint32"
+
+[[fields]]
+name = "EffectMechanic2"
+type = "uint32"
+
+[[fields]]
+name = "EffectMechanic3"
+type = "uint32"
+
+[[fields]]
+name = "EffectImplicitTargetA1"
+type = "uint32"
+
+[[fields]]
+name = "EffectImplicitTargetA2"
+type = "uint32"
+
+[[fields]]
+name = "EffectImplicitTargetA3"
+type = "uint32"
+
+[[fields]]
+name = "EffectImplicitTargetB1"
+type = "uint32"
+
+[[fields]]
+name = "EffectImplicitTargetB2"
+type = "uint32"
+
+[[fields]]
+name = "EffectImplicitTargetB3"
+type = "uint32"
+
+[[fields]]
+name = "EffectRadiusIndex1"
+type = "uint32"
+description = "References SpellRadius.ID"
+
+[[fields]]
+name = "EffectRadiusIndex2"
+type = "uint32"
+
+[[fields]]
+name = "EffectRadiusIndex3"
+type = "uint32"
+
+[[fields]]
+name = "EffectApplyAuraName1"
+type = "uint32"
+
+[[fields]]
+name = "EffectApplyAuraName2"
+type = "uint32"
+
+[[fields]]
+name = "EffectApplyAuraName3"
+type = "uint32"
+
+[[fields]]
+name = "EffectAmplitude1"
+type = "uint32"
+
+[[fields]]
+name = "EffectAmplitude2"
+type = "uint32"
+
+[[fields]]
+name = "EffectAmplitude3"
+type = "uint32"
+
+[[fields]]
+name = "EffectMultipleValue1"
+type = "float32"
+
+[[fields]]
+name = "EffectMultipleValue2"
+type = "float32"
+
+[[fields]]
+name = "EffectMultipleValue3"
+type = "float32"
+
+[[fields]]
+name = "EffectChainTarget1"
+type = "uint32"
+
+[[fields]]
+name = "EffectChainTarget2"
+type = "uint32"
+
+[[fields]]
+name = "EffectChainTarget3"
+type = "uint32"
+
+[[fields]]
+name = "EffectItemType1"
+type = "uint32"
+
+[[fields]]
+name = "EffectItemType2"
+type = "uint32"
+
+[[fields]]
+name = "EffectItemType3"
+type = "uint32"
+
+[[fields]]
+name = "EffectMiscValue1"
+type = "int32"
+
+[[fields]]
+name = "EffectMiscValue2"
+type = "int32"
+
+[[fields]]
+name = "EffectMiscValue3"
+type = "int32"
+
+[[fields]]
+name = "EffectMiscValueB1"
+type = "int32"
+
+[[fields]]
+name = "EffectMiscValueB2"
+type = "int32"
+
+[[fields]]
+name = "EffectMiscValueB3"
+type = "int32"
+
+[[fields]]
+name = "EffectTriggerSpell1"
+type = "uint32"
+
+[[fields]]
+name = "EffectTriggerSpell2"
+type = "uint32"
+
+[[fields]]
+name = "EffectTriggerSpell3"
+type = "uint32"
+
+[[fields]]
+name = "EffectPointsPerComboPoint1"
+type = "float32"
+
+[[fields]]
+name = "EffectPointsPerComboPoint2"
+type = "float32"
+
+[[fields]]
+name = "EffectPointsPerComboPoint3"
+type = "float32"
+
+[[fields]]
+name = "EffectSpellClassMaskA1"
+type = "uint32"
+
+[[fields]]
+name = "EffectSpellClassMaskA2"
+type = "uint32"
+
+[[fields]]
+name = "EffectSpellClassMaskA3"
+type = "uint32"
+
+[[fields]]
+name = "EffectSpellClassMaskB1"
+type = "uint32"
+
+[[fields]]
+name = "EffectSpellClassMaskB2"
+type = "uint32"
+
+[[fields]]
+name = "EffectSpellClassMaskB3"
+type = "uint32"
+
+[[fields]]
+name = "EffectSpellClassMaskC1"
+type = "uint32"
+
+[[fields]]
+name = "EffectSpellClassMaskC2"
+type = "uint32"
+
+[[fields]]
+name = "EffectSpellClassMaskC3"
+type = "uint32"
+
+[[fields]]
+name = "SpellVisual1"
+type = "uint32"
+
+[[fields]]
+name = "SpellVisual2"
+type = "uint32"
+
+[[fields]]
+name = "SpellIconID"
+type = "uint32"
+
+[[fields]]
+name = "ActiveIconID"
+type = "uint32"
+
+[[fields]]
+name = "SpellPriority"
+type = "uint32"
+
+[[fields]]
+name = "SpellName"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "SpellRank"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "SpellDescription"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "SpellToolTip"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "ManaCostPercentage"
+type = "uint32"
+
+[[fields]]
+name = "StartRecoveryCategory"
+type = "uint32"
+
+[[fields]]
+name = "StartRecoveryTime"
+type = "uint32"
+
+[[fields]]
+name = "MaximumTargetLevel"
+type = "uint32"
+
+[[fields]]
+name = "SpellFamilyName"
+type = "uint32"
+
+[[fields]]
+name = "SpellFamilyFlags"
+type = "uint32"
+
+[[fields]]
+name = "SpellFamilyFlags1"
+type = "uint32"
+
+[[fields]]
+name = "SpellFamilyFlags2"
+type = "uint32"
+
+[[fields]]
+name = "MaximumAffectedTargets"
+type = "uint32"
+
+[[fields]]
+name = "DamageClass"
+type = "uint32"
+
+[[fields]]
+name = "PreventionType"
+type = "uint32"
+
+[[fields]]
+name = "StanceBarOrder"
+type = "uint32"
+
+[[fields]]
+name = "EffectDamageMultiplier1"
+type = "float32"
+
+[[fields]]
+name = "EffectDamageMultiplier2"
+type = "float32"
+
+[[fields]]
+name = "EffectDamageMultiplier3"
+type = "float32"
+
+[[fields]]
+name = "MinimumFactionId"
+type = "uint32"
+
+[[fields]]
+name = "MinimumReputation"
+type = "uint32"
+
+[[fields]]
+name = "RequiredAuraVision"
+type = "uint32"
+
+[[fields]]
+name = "TotemCategory1"
+type = "uint32"
+
+[[fields]]
+name = "TotemCategory2"
+type = "uint32"
+
+[[fields]]
+name = "AreaGroupID"
+type = "uint32"
+
+[[fields]]
+name = "SchoolMask"
+type = "flags"
+enum = "SpellSchool"
+description = "Bitmask of damage school(s)"
+
+[[fields]]
+name = "RuneCostID"
+type = "uint32"
+
+[[fields]]
+name = "SpellMissileID"
+type = "uint32"
+
+[[fields]]
+name = "PowerDisplayId"
+type = "uint32"
+
+[[fields]]
+name = "EffectBonusMultiplier1"
+type = "float32"
+
+[[fields]]
+name = "EffectBonusMultiplier2"
+type = "float32"
+
+[[fields]]
+name = "EffectBonusMultiplier3"
+type = "float32"
+
+[[fields]]
+name = "SpellDescriptionVariableID"
+type = "uint32"
+
+[[fields]]
+name = "SpellDifficultyID"
+type = "uint32"
+
+[enums.SpellSchool]
+0 = "Physical"
+1 = "Holy"
+2 = "Fire"
+3 = "Nature"
+4 = "Frost"
+5 = "Shadow"
+6 = "Arcane"

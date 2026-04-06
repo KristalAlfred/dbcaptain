@@ -1,0 +1,97 @@
+[table]
+name = "WeaponImpactSounds"
+build = "3.3.5a"
+record_size = 92
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassID"
+type = "uint32"
+
+# 0 = wood parry material, 1 = metal parry material
+[[fields]]
+name = "ParrySoundType"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID1"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID2"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID3"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID4"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID5"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID6"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID7"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID8"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID9"
+type = "uint32"
+
+[[fields]]
+name = "ImpactSoundID10"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID1"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID2"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID3"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID4"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID5"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID6"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID7"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID8"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID9"
+type = "uint32"
+
+[[fields]]
+name = "CritImpactSoundID10"
+type = "uint32"

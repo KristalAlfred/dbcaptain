@@ -1,0 +1,41 @@
+[table]
+name = "DungeonMap"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "FloorIndex"
+type = "uint32"
+
+[[fields]]
+name = "MinX"
+type = "float32"
+description = "Lower bound of the X range used for scaling"
+
+[[fields]]
+name = "MinY"
+type = "float32"
+description = "Lower bound of the Y range used for scaling"
+
+[[fields]]
+name = "MaxX"
+type = "float32"
+description = "Upper bound of the X range used for scaling"
+
+[[fields]]
+name = "MaxY"
+type = "float32"
+description = "Upper bound of the Y range used for scaling"
+
+[[fields]]
+name = "ParentWorldMapID"
+type = "uint32"
+description = "Restricts display to a specific area"

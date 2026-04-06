@@ -1,0 +1,25 @@
+[table]
+name = "AuctionHouse"
+build = "3.3.5a"
+record_size = 84
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "FactionID"
+type = "uint32"
+
+[[fields]]
+name = "DepositRate"
+type = "uint32"
+
+[[fields]]
+name = "AuctionCut"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9

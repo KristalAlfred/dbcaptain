@@ -1,0 +1,48 @@
+[table]
+name = "GroundEffectTexture"
+build = "3.3.5a"
+record_size = 44
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "DoodadID1"
+type = "uint32"
+
+[[fields]]
+name = "DoodadID2"
+type = "uint32"
+
+[[fields]]
+name = "DoodadID3"
+type = "uint32"
+
+[[fields]]
+name = "DoodadID4"
+type = "uint32"
+
+[[fields]]
+name = "DoodadWeight1"
+type = "uint32"
+
+[[fields]]
+name = "DoodadWeight2"
+type = "uint32"
+
+[[fields]]
+name = "DoodadWeight3"
+type = "uint32"
+
+[[fields]]
+name = "DoodadWeight4"
+type = "uint32"
+
+[[fields]]
+name = "Density"
+type = "uint32"
+
+[[fields]]
+name = "SoundID"
+type = "uint32"

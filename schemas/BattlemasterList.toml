@@ -1,0 +1,74 @@
+[table]
+name = "BattlemasterList"
+build = "3.3.5a"
+record_size = 128
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID1"
+type = "int32"
+
+[[fields]]
+name = "MapID2"
+type = "int32"
+
+[[fields]]
+name = "MapID3"
+type = "int32"
+
+[[fields]]
+name = "MapID4"
+type = "int32"
+
+[[fields]]
+name = "MapID5"
+type = "int32"
+
+[[fields]]
+name = "MapID6"
+type = "int32"
+
+[[fields]]
+name = "MapID7"
+type = "int32"
+
+[[fields]]
+name = "MapID8"
+type = "int32"
+
+[[fields]]
+name = "InstanceType"
+type = "enum"
+enum = "InstanceType"
+
+[[fields]]
+name = "GroupsAllowed"
+type = "bool32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "MaxGroupSize"
+type = "uint32"
+
+[[fields]]
+name = "HolidayWorldState"
+type = "uint32"
+
+[[fields]]
+name = "MinLevel"
+type = "uint32"
+
+[[fields]]
+name = "MaxLevel"
+type = "uint32"
+
+[enums.InstanceType]
+3 = "Battleground"
+4 = "Arena"

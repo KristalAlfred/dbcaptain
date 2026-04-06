@@ -1,0 +1,37 @@
+[table]
+name = "AreaGroup"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "AreaID1"
+type = "uint32"
+
+[[fields]]
+name = "AreaID2"
+type = "uint32"
+
+[[fields]]
+name = "AreaID3"
+type = "uint32"
+
+[[fields]]
+name = "AreaID4"
+type = "uint32"
+
+[[fields]]
+name = "AreaID5"
+type = "uint32"
+
+[[fields]]
+name = "AreaID6"
+type = "uint32"
+
+[[fields]]
+name = "NextAreaGroupID"
+type = "uint32"
+description = "Chain to another AreaGroup when >6 areas needed"

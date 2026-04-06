@@ -1,0 +1,54 @@
+[table]
+name = "ItemSubClass"
+build = "3.3.5a"
+record_size = 176
+
+[[fields]]
+name = "ClassID"
+type = "uint32"
+
+[[fields]]
+name = "SubClassID"
+type = "uint32"
+
+[[fields]]
+name = "PrerequisiteProficiency"
+type = "uint32"
+
+[[fields]]
+name = "PostrequisiteProficiency"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "DisplayFlags"
+type = "uint32"
+
+[[fields]]
+name = "WeaponParrySeq"
+type = "uint32"
+
+[[fields]]
+name = "WeaponReadySeq"
+type = "uint32"
+
+[[fields]]
+name = "WeaponAttackSeq"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSwingSize"
+type = "uint32"
+
+[[fields]]
+name = "DisplayName"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "VerboseName"
+type = "locale_string"
+locales = 9

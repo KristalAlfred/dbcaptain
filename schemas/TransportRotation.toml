@@ -1,0 +1,32 @@
+[table]
+name = "TransportRotation"
+build = "3.3.5a"
+record_size = 28
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "GameObjectsID"
+type = "uint32"
+
+[[fields]]
+name = "TimeIndex"
+type = "uint32"
+
+[[fields]]
+name = "RotX"
+type = "float32"
+
+[[fields]]
+name = "RotY"
+type = "float32"
+
+[[fields]]
+name = "RotZ"
+type = "float32"
+
+[[fields]]
+name = "RotW"
+type = "float32"

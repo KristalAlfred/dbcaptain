@@ -1,0 +1,16 @@
+[table]
+name = "PaperDollItemFrame"
+build = "3.3.5a"
+record_size = 12
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SlotIcon"
+type = "string_ref"
+
+[[fields]]
+name = "SlotNumber"
+type = "uint32"

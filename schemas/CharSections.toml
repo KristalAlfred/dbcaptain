@@ -1,0 +1,44 @@
+[table]
+name = "CharSections"
+build = "3.3.5a"
+record_size = 40
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "RaceID"
+type = "uint32"
+
+[[fields]]
+name = "Gender"
+type = "bool32"
+
+[[fields]]
+name = "GeneralType"
+type = "uint32"
+
+[[fields]]
+name = "Texture1"
+type = "string_ref"
+
+[[fields]]
+name = "Texture2"
+type = "string_ref"
+
+[[fields]]
+name = "Texture3"
+type = "string_ref"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "Type"
+type = "uint32"
+
+[[fields]]
+name = "Variation"
+type = "uint32"

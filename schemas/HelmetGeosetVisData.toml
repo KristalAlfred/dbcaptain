@@ -1,0 +1,36 @@
+[table]
+name = "HelmetGeosetVisData"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "HairFlags"
+type = "flags"
+
+[[fields]]
+name = "Facial1Flags"
+type = "flags"
+
+[[fields]]
+name = "Facial2Flags"
+type = "flags"
+
+[[fields]]
+name = "Facial3Flags"
+type = "flags"
+
+[[fields]]
+name = "EarsFlags"
+type = "flags"
+
+[[fields]]
+name = "MiscFlags"
+type = "flags"
+
+[[fields]]
+name = "EyesFlags"
+type = "flags"

@@ -1,0 +1,69 @@
+[table]
+name = "Achievement"
+build = "3.3.5a"
+record_size = 248
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Faction"
+type = "enum"
+enum = "Faction"
+
+[[fields]]
+name = "Map"
+type = "uint32"
+
+[[fields]]
+name = "Previous"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Description"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Category"
+type = "uint32"
+
+[[fields]]
+name = "Points"
+type = "uint32"
+
+[[fields]]
+name = "OrderInCategory"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "SpellIcon"
+type = "uint32"
+
+[[fields]]
+name = "Reward"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "MinCriteriaDemanded"
+type = "uint32"
+
+[[fields]]
+name = "LinkedAchievement"
+type = "uint32"
+
+[enums.Faction]
+-1 = "Both"
+0 = "Horde"
+1 = "Alliance"

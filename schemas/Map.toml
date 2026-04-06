@@ -1,0 +1,93 @@
+[table]
+name = "Map"
+build = "3.3.5a"
+record_size = 264
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Directory"
+type = "string_ref"
+
+[[fields]]
+name = "InstanceType"
+type = "enum"
+enum = "InstanceType"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "PVP"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "AreaTableID"
+type = "uint32"
+
+[[fields]]
+name = "HordeDescription"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "AllianceDescription"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "LoadingScreenID"
+type = "uint32"
+
+[[fields]]
+name = "MinimapIconScale"
+type = "float32"
+
+[[fields]]
+name = "CorpseMapID"
+type = "int32"
+
+[[fields]]
+name = "CorpseX"
+type = "float32"
+
+[[fields]]
+name = "CorpseY"
+type = "float32"
+
+[[fields]]
+name = "TimeOfDayOverride"
+type = "int32"
+
+[[fields]]
+name = "ExpansionID"
+type = "enum"
+enum = "Expansion"
+
+[[fields]]
+name = "RaidOffset"
+type = "uint32"
+
+[[fields]]
+name = "MaxPlayers"
+type = "uint32"
+
+[enums.InstanceType]
+0 = "None"
+1 = "Party"
+2 = "Raid"
+3 = "PVP"
+4 = "Arena"
+
+[enums.Expansion]
+0 = "Classic"
+1 = "BurningCrusade"
+2 = "WrathOfTheLichKing"

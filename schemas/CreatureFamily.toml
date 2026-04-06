@@ -1,0 +1,59 @@
+[table]
+name = "CreatureFamily"
+build = "3.3.5a"
+record_size = 112
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MinScale"
+type = "float32"
+
+[[fields]]
+name = "MinScaleLevel"
+type = "uint32"
+
+[[fields]]
+name = "MaxScale"
+type = "float32"
+
+[[fields]]
+name = "MaxScaleLevel"
+type = "uint32"
+
+[[fields]]
+name = "SkillLine1"
+type = "uint32"
+
+[[fields]]
+name = "SkillLine2"
+type = "uint32"
+
+[[fields]]
+name = "PetFoodMask"
+type = "flags"
+
+[[fields]]
+name = "PetTalentType"
+type = "enum"
+enum = "PetTalentType"
+
+[[fields]]
+name = "CategoryEnumID"
+type = "int32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "IconFile"
+type = "string_ref"
+
+[enums.PetTalentType]
+0 = "Ferocity"
+1 = "Tenacity"
+2 = "Cunning"

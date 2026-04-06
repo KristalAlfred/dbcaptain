@@ -1,0 +1,157 @@
+[table]
+name = "CreatureSoundData"
+build = "3.3.5a"
+record_size = 152
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SoundExertionID"
+type = "uint32"
+
+[[fields]]
+name = "SoundExertionCriticalID"
+type = "uint32"
+
+[[fields]]
+name = "SoundInjuryID"
+type = "uint32"
+
+[[fields]]
+name = "SoundInjuryCriticalID"
+type = "uint32"
+
+[[fields]]
+name = "SoundInjuryCrushingBlowID"
+type = "uint32"
+
+[[fields]]
+name = "SoundDeathID"
+type = "uint32"
+
+[[fields]]
+name = "SoundStunID"
+type = "uint32"
+
+[[fields]]
+name = "SoundStandID"
+type = "uint32"
+
+[[fields]]
+name = "SoundFootstepID"
+type = "uint32"
+
+[[fields]]
+name = "SoundAggroID"
+type = "uint32"
+
+[[fields]]
+name = "SoundWingFlapID"
+type = "uint32"
+
+[[fields]]
+name = "SoundWingGlideID"
+type = "uint32"
+
+[[fields]]
+name = "SoundAlertID"
+type = "uint32"
+
+[[fields]]
+name = "SoundFidget1"
+type = "uint32"
+
+[[fields]]
+name = "SoundFidget2"
+type = "uint32"
+
+[[fields]]
+name = "SoundFidget3"
+type = "uint32"
+
+[[fields]]
+name = "SoundFidget4"
+type = "uint32"
+
+[[fields]]
+name = "SoundFidget5"
+type = "uint32"
+
+[[fields]]
+name = "CustomAttack1"
+type = "uint32"
+
+[[fields]]
+name = "CustomAttack2"
+type = "uint32"
+
+[[fields]]
+name = "CustomAttack3"
+type = "uint32"
+
+[[fields]]
+name = "CustomAttack4"
+type = "uint32"
+
+[[fields]]
+name = "NPCSoundID"
+type = "uint32"
+
+[[fields]]
+name = "LoopSoundID"
+type = "uint32"
+
+[[fields]]
+name = "CreatureImpactType"
+type = "uint32"
+
+[[fields]]
+name = "SoundJumpStartID"
+type = "uint32"
+
+[[fields]]
+name = "SoundJumpEndID"
+type = "uint32"
+
+[[fields]]
+name = "SoundPetAttackID"
+type = "uint32"
+
+[[fields]]
+name = "SoundPetOrderID"
+type = "uint32"
+
+[[fields]]
+name = "SoundPetDismissID"
+type = "uint32"
+
+[[fields]]
+name = "FidgetDelaySecondsMin"
+type = "float32"
+
+[[fields]]
+name = "FidgetDelaySecondsMax"
+type = "float32"
+
+[[fields]]
+name = "BirthSoundID"
+type = "uint32"
+
+[[fields]]
+name = "SpellCastDirectedSoundID"
+type = "uint32"
+
+[[fields]]
+name = "SubmergeSoundID"
+type = "uint32"
+
+[[fields]]
+name = "SubmergedSoundID"
+type = "uint32"
+
+[[fields]]
+name = "CreatureSoundDataIDPet"
+type = "uint32"
+

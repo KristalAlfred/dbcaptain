@@ -1,0 +1,33 @@
+[table]
+name = "Exhaustion"
+build = "3.3.5a"
+record_size = 92
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Xp"
+type = "uint32"
+
+[[fields]]
+name = "Factor"
+type = "float32"
+
+[[fields]]
+name = "OutdoorHours"
+type = "float32"
+
+[[fields]]
+name = "InnHours"
+type = "float32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Threshold"
+type = "float32"

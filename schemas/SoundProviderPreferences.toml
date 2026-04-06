@@ -1,0 +1,100 @@
+[table]
+name = "SoundProviderPreferences"
+build = "3.3.5a"
+record_size = 96
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Description"
+type = "string_ref"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "EAXEnvironmentSelection"
+type = "uint32"
+
+[[fields]]
+name = "EAXDecayTime"
+type = "float32"
+
+[[fields]]
+name = "EAX2EnvironmentSize"
+type = "float32"
+
+[[fields]]
+name = "EAX2EnvironmentDiffusion"
+type = "float32"
+
+[[fields]]
+name = "EAX2Room"
+type = "int32"
+
+[[fields]]
+name = "EAX2RoomHF"
+type = "int32"
+
+[[fields]]
+name = "EAX2DecayHFRatio"
+type = "float32"
+
+[[fields]]
+name = "EAX2Reflections"
+type = "int32"
+
+[[fields]]
+name = "EAX2ReflectionsDelay"
+type = "float32"
+
+[[fields]]
+name = "EAX2Reverb"
+type = "int32"
+
+[[fields]]
+name = "EAX2ReverbDelay"
+type = "float32"
+
+[[fields]]
+name = "EAX2RoomRolloff"
+type = "float32"
+
+[[fields]]
+name = "EAX2AirAbsorption"
+type = "float32"
+
+[[fields]]
+name = "EAX3RoomLF"
+type = "int32"
+
+[[fields]]
+name = "EAX3DecayLFRatio"
+type = "float32"
+
+[[fields]]
+name = "EAX3EchoTime"
+type = "float32"
+
+[[fields]]
+name = "EAX3EchoDepth"
+type = "float32"
+
+[[fields]]
+name = "EAX3ModulationTime"
+type = "float32"
+
+[[fields]]
+name = "EAX3ModulationDepth"
+type = "float32"
+
+[[fields]]
+name = "EAX3HFReference"
+type = "float32"
+
+[[fields]]
+name = "EAX3LFReference"
+type = "float32"

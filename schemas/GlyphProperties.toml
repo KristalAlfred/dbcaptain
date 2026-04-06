@@ -1,0 +1,25 @@
+[table]
+name = "GlyphProperties"
+build = "3.3.5a"
+record_size = 16
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SpellID"
+type = "uint32"
+
+[[fields]]
+name = "GlyphType"
+type = "enum"
+enum = "GlyphType"
+
+[[fields]]
+name = "SpellIconID"
+type = "uint32"
+
+[enums.GlyphType]
+0 = "Major"
+1 = "Minor"

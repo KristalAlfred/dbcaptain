@@ -1,0 +1,36 @@
+[table]
+name = "ObjectEffectModifier"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "InputType"
+type = "uint32"
+
+[[fields]]
+name = "MapType"
+type = "uint32"
+
+[[fields]]
+name = "OutputType"
+type = "uint32"
+
+[[fields]]
+name = "Param1"
+type = "float32"
+
+[[fields]]
+name = "Param2"
+type = "float32"
+
+[[fields]]
+name = "Param3"
+type = "float32"
+
+[[fields]]
+name = "Param4"
+type = "float32"

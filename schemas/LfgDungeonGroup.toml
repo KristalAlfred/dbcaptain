@@ -1,0 +1,25 @@
+[table]
+name = "LfgDungeonGroup"
+build = "3.3.5a"
+record_size = 84
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "OrderIndex"
+type = "uint32"
+
+[[fields]]
+name = "ParentGroupID"
+type = "uint32"
+
+[[fields]]
+name = "TypeID"
+type = "uint32"

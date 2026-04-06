@@ -1,0 +1,32 @@
+[table]
+name = "DeathThudLookups"
+build = "3.3.5a"
+record_size = 20
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SizeClass"
+type = "enum"
+enum = "SizeClass"
+
+[[fields]]
+name = "TerrainTypeSoundID"
+type = "uint32"
+
+[[fields]]
+name = "SoundEntryID"
+type = "uint32"
+
+[[fields]]
+name = "SoundEntryIDWater"
+type = "uint32"
+
+[enums.SizeClass]
+0 = "Small"
+1 = "Medium"
+3 = "Large"
+4 = "Giant"
+5 = "Colossal"

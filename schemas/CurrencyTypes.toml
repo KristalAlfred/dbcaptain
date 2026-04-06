@@ -1,0 +1,20 @@
+[table]
+name = "CurrencyTypes"
+build = "3.3.5a"
+record_size = 16
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ItemID"
+type = "uint32"
+
+[[fields]]
+name = "CategoryID"
+type = "uint32"
+
+[[fields]]
+name = "BitIndex"
+type = "uint32"

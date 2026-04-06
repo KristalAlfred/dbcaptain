@@ -1,0 +1,24 @@
+[table]
+name = "AttackAnimKits"
+build = "3.3.5a"
+record_size = 20
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "AnimationData"
+type = "uint32"
+
+[[fields]]
+name = "AttackAnimTypes"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "WhichHand"
+type = "bool32"

@@ -1,0 +1,38 @@
+[table]
+name = "Emotes"
+build = "3.3.5a"
+record_size = 28
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "EmoteSlashCommand"
+type = "string_ref"
+
+[[fields]]
+name = "AnimID"
+type = "uint32"
+
+[[fields]]
+name = "EmoteFlags"
+type = "flags"
+
+[[fields]]
+name = "EmoteSpecProc"
+type = "enum"
+enum = "EmoteSpecProc"
+
+[[fields]]
+name = "EmoteSpecProcParam"
+type = "uint32"
+
+[[fields]]
+name = "EventSoundID"
+type = "uint32"
+
+[enums.EmoteSpecProc]
+0 = "PerformThenRevert"
+1 = "LoopEmote"
+2 = "LoopState"

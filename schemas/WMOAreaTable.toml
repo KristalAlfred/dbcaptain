@@ -1,0 +1,53 @@
+[table]
+name = "WMOAreaTable"
+build = "3.3.5a"
+record_size = 112
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "WMOID"
+type = "uint32"
+
+[[fields]]
+name = "NameSetID"
+type = "uint32"
+
+[[fields]]
+name = "WMOGroupID"
+type = "int32"
+
+[[fields]]
+name = "SoundProviderPref"
+type = "uint32"
+
+[[fields]]
+name = "SoundProviderPrefUnderwater"
+type = "uint32"
+
+[[fields]]
+name = "AmbienceID"
+type = "uint32"
+
+[[fields]]
+name = "ZoneMusic"
+type = "uint32"
+
+[[fields]]
+name = "IntroSound"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "AreaTableID"
+type = "uint32"
+
+[[fields]]
+name = "AreaName"
+type = "locale_string"
+locales = 9

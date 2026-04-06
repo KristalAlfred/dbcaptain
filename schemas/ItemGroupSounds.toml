@@ -1,0 +1,24 @@
+[table]
+name = "ItemGroupSounds"
+build = "3.3.5a"
+record_size = 20
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "PickupSound"
+type = "uint32"
+
+[[fields]]
+name = "PutDownSound"
+type = "uint32"
+
+[[fields]]
+name = "UseSound"
+type = "uint32"
+
+[[fields]]
+name = "CloseSound"
+type = "uint32"

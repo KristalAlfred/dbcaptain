@@ -1,0 +1,152 @@
+[table]
+name = "SpellVisualKit"
+build = "3.3.5a"
+record_size = 148
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "StartAnimID"
+type = "uint32"
+
+[[fields]]
+name = "AnimID"
+type = "uint32"
+
+[[fields]]
+name = "HeadEffect"
+type = "uint32"
+
+[[fields]]
+name = "ChestEffect"
+type = "uint32"
+
+[[fields]]
+name = "BaseEffect"
+type = "uint32"
+
+[[fields]]
+name = "LeftHandEffect"
+type = "uint32"
+
+[[fields]]
+name = "RightHandEffect"
+type = "uint32"
+
+[[fields]]
+name = "BreathEffect"
+type = "uint32"
+
+[[fields]]
+name = "LeftWeaponEffect"
+type = "uint32"
+
+[[fields]]
+name = "RightWeaponEffect"
+type = "uint32"
+
+[[fields]]
+name = "SpecialEffect1"
+type = "uint32"
+
+[[fields]]
+name = "SpecialEffect2"
+type = "uint32"
+
+[[fields]]
+name = "SpecialEffect3"
+type = "uint32"
+
+[[fields]]
+name = "WorldEffect"
+type = "uint32"
+
+[[fields]]
+name = "SoundID"
+type = "uint32"
+
+[[fields]]
+name = "ShakeID"
+type = "uint32"
+
+[[fields]]
+name = "CharProc1"
+type = "uint32"
+
+[[fields]]
+name = "CharProc2"
+type = "uint32"
+
+[[fields]]
+name = "CharProc3"
+type = "uint32"
+
+[[fields]]
+name = "CharProc4"
+type = "uint32"
+
+[[fields]]
+name = "CharParamZero1"
+type = "float32"
+
+[[fields]]
+name = "CharParamZero2"
+type = "float32"
+
+[[fields]]
+name = "CharParamZero3"
+type = "float32"
+
+[[fields]]
+name = "CharParamZero4"
+type = "float32"
+
+[[fields]]
+name = "CharParamOne1"
+type = "float32"
+
+[[fields]]
+name = "CharParamOne2"
+type = "float32"
+
+[[fields]]
+name = "CharParamOne3"
+type = "float32"
+
+[[fields]]
+name = "CharParamOne4"
+type = "float32"
+
+[[fields]]
+name = "CharParamTwo1"
+type = "float32"
+
+[[fields]]
+name = "CharParamTwo2"
+type = "float32"
+
+[[fields]]
+name = "CharParamTwo3"
+type = "float32"
+
+[[fields]]
+name = "CharParamTwo4"
+type = "float32"
+
+[[fields]]
+name = "CharParamThree1"
+type = "float32"
+
+[[fields]]
+name = "CharParamThree2"
+type = "float32"
+
+[[fields]]
+name = "CharParamThree3"
+type = "float32"
+
+[[fields]]
+name = "CharParamThree4"
+type = "float32"

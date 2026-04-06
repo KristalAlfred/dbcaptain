@@ -1,0 +1,136 @@
+[table]
+name = "SkillTiers"
+build = "3.3.5a"
+record_size = 132
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Cost1"
+type = "uint32"
+
+[[fields]]
+name = "Cost2"
+type = "uint32"
+
+[[fields]]
+name = "Cost3"
+type = "uint32"
+
+[[fields]]
+name = "Cost4"
+type = "uint32"
+
+[[fields]]
+name = "Cost5"
+type = "uint32"
+
+[[fields]]
+name = "Cost6"
+type = "uint32"
+
+[[fields]]
+name = "Cost7"
+type = "uint32"
+
+[[fields]]
+name = "Cost8"
+type = "uint32"
+
+[[fields]]
+name = "Cost9"
+type = "uint32"
+
+[[fields]]
+name = "Cost10"
+type = "uint32"
+
+[[fields]]
+name = "Cost11"
+type = "uint32"
+
+[[fields]]
+name = "Cost12"
+type = "uint32"
+
+[[fields]]
+name = "Cost13"
+type = "uint32"
+
+[[fields]]
+name = "Cost14"
+type = "uint32"
+
+[[fields]]
+name = "Cost15"
+type = "uint32"
+
+[[fields]]
+name = "Cost16"
+type = "uint32"
+
+[[fields]]
+name = "Value1"
+type = "uint32"
+
+[[fields]]
+name = "Value2"
+type = "uint32"
+
+[[fields]]
+name = "Value3"
+type = "uint32"
+
+[[fields]]
+name = "Value4"
+type = "uint32"
+
+[[fields]]
+name = "Value5"
+type = "uint32"
+
+[[fields]]
+name = "Value6"
+type = "uint32"
+
+[[fields]]
+name = "Value7"
+type = "uint32"
+
+[[fields]]
+name = "Value8"
+type = "uint32"
+
+[[fields]]
+name = "Value9"
+type = "uint32"
+
+[[fields]]
+name = "Value10"
+type = "uint32"
+
+[[fields]]
+name = "Value11"
+type = "uint32"
+
+[[fields]]
+name = "Value12"
+type = "uint32"
+
+[[fields]]
+name = "Value13"
+type = "uint32"
+
+[[fields]]
+name = "Value14"
+type = "uint32"
+
+[[fields]]
+name = "Value15"
+type = "uint32"
+
+[[fields]]
+name = "Value16"
+type = "uint32"

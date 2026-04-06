@@ -1,0 +1,37 @@
+[table]
+name = "DanceMoves"
+build = "3.3.5a"
+record_size = 96
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Type"
+type = "uint32"
+
+[[fields]]
+name = "Value"
+type = "uint32"
+
+[[fields]]
+name = "Fallback"
+type = "uint32"
+
+[[fields]]
+name = "RaceMask"
+type = "flags"
+
+[[fields]]
+name = "Internal"
+type = "string_ref"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "LockID"
+type = "uint32"

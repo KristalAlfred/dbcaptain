@@ -1,0 +1,141 @@
+[table]
+name = "LightIntBand"
+build = "3.3.5a"
+record_size = 136
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "NumEntries"
+type = "uint32"
+description = "Number of populated time/data pairs in this row (0-16)"
+
+[[fields]]
+name = "Time1"
+type = "uint32"
+
+[[fields]]
+name = "Time2"
+type = "uint32"
+
+[[fields]]
+name = "Time3"
+type = "uint32"
+
+[[fields]]
+name = "Time4"
+type = "uint32"
+
+[[fields]]
+name = "Time5"
+type = "uint32"
+
+[[fields]]
+name = "Time6"
+type = "uint32"
+
+[[fields]]
+name = "Time7"
+type = "uint32"
+
+[[fields]]
+name = "Time8"
+type = "uint32"
+
+[[fields]]
+name = "Time9"
+type = "uint32"
+
+[[fields]]
+name = "Time10"
+type = "uint32"
+
+[[fields]]
+name = "Time11"
+type = "uint32"
+
+[[fields]]
+name = "Time12"
+type = "uint32"
+
+[[fields]]
+name = "Time13"
+type = "uint32"
+
+[[fields]]
+name = "Time14"
+type = "uint32"
+
+[[fields]]
+name = "Time15"
+type = "uint32"
+
+[[fields]]
+name = "Time16"
+type = "uint32"
+
+[[fields]]
+name = "Data1"
+type = "uint32"
+
+[[fields]]
+name = "Data2"
+type = "uint32"
+
+[[fields]]
+name = "Data3"
+type = "uint32"
+
+[[fields]]
+name = "Data4"
+type = "uint32"
+
+[[fields]]
+name = "Data5"
+type = "uint32"
+
+[[fields]]
+name = "Data6"
+type = "uint32"
+
+[[fields]]
+name = "Data7"
+type = "uint32"
+
+[[fields]]
+name = "Data8"
+type = "uint32"
+
+[[fields]]
+name = "Data9"
+type = "uint32"
+
+[[fields]]
+name = "Data10"
+type = "uint32"
+
+[[fields]]
+name = "Data11"
+type = "uint32"
+
+[[fields]]
+name = "Data12"
+type = "uint32"
+
+[[fields]]
+name = "Data13"
+type = "uint32"
+
+[[fields]]
+name = "Data14"
+type = "uint32"
+
+[[fields]]
+name = "Data15"
+type = "uint32"
+
+[[fields]]
+name = "Data16"
+type = "uint32"

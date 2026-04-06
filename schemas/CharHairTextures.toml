@@ -1,0 +1,36 @@
+[table]
+name = "CharHairTextures"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Race"
+type = "uint32"
+
+[[fields]]
+name = "Gender"
+type = "bool32"
+
+[[fields]]
+name = "Unknown1"
+type = "bool32"
+
+[[fields]]
+name = "Unknown2"
+type = "uint32"
+
+[[fields]]
+name = "Unknown3"
+type = "uint32"
+
+[[fields]]
+name = "Unknown4"
+type = "uint32"
+
+[[fields]]
+name = "Unknown5"
+type = "uint32"

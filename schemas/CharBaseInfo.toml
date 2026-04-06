@@ -1,0 +1,12 @@
+[table]
+name = "CharBaseInfo"
+build = "3.3.5a"
+record_size = 8
+
+[[fields]]
+name = "RaceID"
+type = "uint32"
+
+[[fields]]
+name = "ClassID"
+type = "uint32"

@@ -1,0 +1,12 @@
+[table]
+name = "FootprintTextures"
+build = "3.3.5a"
+record_size = 8
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "FootstepFilename"
+type = "string_ref"

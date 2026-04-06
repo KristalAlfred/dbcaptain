@@ -1,0 +1,50 @@
+[table]
+name = "BannedAddOns"
+build = "3.3.5a"
+record_size = 44
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "NameMD5_1"
+type = "uint32"
+
+[[fields]]
+name = "NameMD5_2"
+type = "uint32"
+
+[[fields]]
+name = "NameMD5_3"
+type = "uint32"
+
+[[fields]]
+name = "NameMD5_4"
+type = "uint32"
+
+[[fields]]
+name = "VersionMD5_1"
+type = "uint32"
+
+[[fields]]
+name = "VersionMD5_2"
+type = "uint32"
+
+[[fields]]
+name = "VersionMD5_3"
+type = "uint32"
+
+[[fields]]
+name = "VersionMD5_4"
+type = "uint32"
+
+[[fields]]
+name = "LastModified"
+type = "uint32"
+description = "Unix timestamp"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+description = "0x1 = is banned"

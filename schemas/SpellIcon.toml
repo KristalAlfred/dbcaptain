@@ -1,0 +1,12 @@
+[table]
+name = "SpellIcon"
+build = "3.3.5a"
+record_size = 8
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "File"
+type = "string_ref"

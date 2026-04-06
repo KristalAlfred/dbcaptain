@@ -1,0 +1,72 @@
+[table]
+name = "WorldMapOverlay"
+build = "3.3.5a"
+record_size = 68
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapAreaID"
+type = "uint32"
+
+[[fields]]
+name = "AreaID1"
+type = "uint32"
+
+[[fields]]
+name = "AreaID2"
+type = "uint32"
+
+[[fields]]
+name = "AreaID3"
+type = "uint32"
+
+[[fields]]
+name = "AreaID4"
+type = "uint32"
+
+[[fields]]
+name = "LocationX"
+type = "float32"
+
+[[fields]]
+name = "LocationY"
+type = "float32"
+
+[[fields]]
+name = "TextureName"
+type = "string_ref"
+
+[[fields]]
+name = "TextureWidth"
+type = "uint32"
+
+[[fields]]
+name = "TextureHeight"
+type = "uint32"
+
+[[fields]]
+name = "OffsetX"
+type = "uint32"
+
+[[fields]]
+name = "OffsetY"
+type = "uint32"
+
+[[fields]]
+name = "HitRectTop"
+type = "uint32"
+
+[[fields]]
+name = "HitRectLeft"
+type = "uint32"
+
+[[fields]]
+name = "HitRectBottom"
+type = "uint32"
+
+[[fields]]
+name = "HitRectRight"
+type = "uint32"

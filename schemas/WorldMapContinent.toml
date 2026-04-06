@@ -1,0 +1,56 @@
+[table]
+name = "WorldMapContinent"
+build = "3.3.5a"
+record_size = 52
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "LeftBoundary"
+type = "uint32"
+
+[[fields]]
+name = "RightBoundary"
+type = "uint32"
+
+[[fields]]
+name = "TopBoundary"
+type = "uint32"
+
+[[fields]]
+name = "BottomBoundary"
+type = "uint32"
+
+[[fields]]
+name = "ContinentOffset1"
+type = "float32"
+
+[[fields]]
+name = "ContinentOffset2"
+type = "float32"
+
+[[fields]]
+name = "Scale"
+type = "float32"
+
+[[fields]]
+name = "TaxiMin1"
+type = "float32"
+
+[[fields]]
+name = "TaxiMin2"
+type = "float32"
+
+[[fields]]
+name = "TaxiMax1"
+type = "float32"
+
+[[fields]]
+name = "TaxiMax2"
+type = "float32"

@@ -1,0 +1,12 @@
+[table]
+name = "ObjectEffectGroup"
+build = "3.3.5a"
+record_size = 8
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"

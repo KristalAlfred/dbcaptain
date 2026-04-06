@@ -1,0 +1,56 @@
+[table]
+name = "SoundFilterElem"
+build = "3.3.5a"
+record_size = 52
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SoundFilterID"
+type = "uint32"
+
+[[fields]]
+name = "OrderIndex"
+type = "uint32"
+
+[[fields]]
+name = "FilterType"
+type = "uint32"
+
+[[fields]]
+name = "Params1"
+type = "float32"
+
+[[fields]]
+name = "Params2"
+type = "float32"
+
+[[fields]]
+name = "Params3"
+type = "float32"
+
+[[fields]]
+name = "Params4"
+type = "float32"
+
+[[fields]]
+name = "Params5"
+type = "float32"
+
+[[fields]]
+name = "Params6"
+type = "float32"
+
+[[fields]]
+name = "Params7"
+type = "float32"
+
+[[fields]]
+name = "Params8"
+type = "float32"
+
+[[fields]]
+name = "Params9"
+type = "float32"

@@ -1,0 +1,37 @@
+[table]
+name = "ItemRandomProperties"
+build = "3.3.5a"
+record_size = 96
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"
+
+[[fields]]
+name = "Enchantment1"
+type = "uint32"
+
+[[fields]]
+name = "Enchantment2"
+type = "uint32"
+
+[[fields]]
+name = "Enchantment3"
+type = "uint32"
+
+[[fields]]
+name = "Enchantment4"
+type = "uint32"
+
+[[fields]]
+name = "Enchantment5"
+type = "uint32"
+
+[[fields]]
+name = "Suffix"
+type = "locale_string"
+locales = 9

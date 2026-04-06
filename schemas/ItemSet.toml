@@ -1,0 +1,153 @@
+[table]
+name = "ItemSet"
+build = "3.3.5a"
+record_size = 212
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "ItemID_1"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_2"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_3"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_4"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_5"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_6"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_7"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_8"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_9"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_10"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_11"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_12"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_13"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_14"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_15"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_16"
+type = "uint32"
+
+[[fields]]
+name = "ItemID_17"
+type = "uint32"
+
+[[fields]]
+name = "SetSpellID_1"
+type = "uint32"
+
+[[fields]]
+name = "SetSpellID_2"
+type = "uint32"
+
+[[fields]]
+name = "SetSpellID_3"
+type = "uint32"
+
+[[fields]]
+name = "SetSpellID_4"
+type = "uint32"
+
+[[fields]]
+name = "SetSpellID_5"
+type = "uint32"
+
+[[fields]]
+name = "SetSpellID_6"
+type = "uint32"
+
+[[fields]]
+name = "SetSpellID_7"
+type = "uint32"
+
+[[fields]]
+name = "SetSpellID_8"
+type = "uint32"
+
+[[fields]]
+name = "SetThreshold_1"
+type = "uint32"
+
+[[fields]]
+name = "SetThreshold_2"
+type = "uint32"
+
+[[fields]]
+name = "SetThreshold_3"
+type = "uint32"
+
+[[fields]]
+name = "SetThreshold_4"
+type = "uint32"
+
+[[fields]]
+name = "SetThreshold_5"
+type = "uint32"
+
+[[fields]]
+name = "SetThreshold_6"
+type = "uint32"
+
+[[fields]]
+name = "SetThreshold_7"
+type = "uint32"
+
+[[fields]]
+name = "SetThreshold_8"
+type = "uint32"
+
+[[fields]]
+name = "RequiredSkillID"
+type = "uint32"
+
+[[fields]]
+name = "RequiredSkillRank"
+type = "uint32"

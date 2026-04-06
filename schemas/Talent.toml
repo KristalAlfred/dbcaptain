@@ -1,0 +1,88 @@
+[table]
+name = "Talent"
+build = "3.3.5a"
+record_size = 84
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "TalentTabID"
+type = "uint32"
+
+[[fields]]
+name = "TierID"
+type = "uint32"
+
+[[fields]]
+name = "ColumnIndex"
+type = "uint32"
+
+[[fields]]
+name = "SpellRank1"
+type = "uint32"
+
+[[fields]]
+name = "SpellRank2"
+type = "uint32"
+
+[[fields]]
+name = "SpellRank3"
+type = "uint32"
+
+[[fields]]
+name = "SpellRank4"
+type = "uint32"
+
+[[fields]]
+name = "SpellRank5"
+type = "uint32"
+
+[[fields]]
+name = "SpellRank6"
+type = "uint32"
+
+[[fields]]
+name = "SpellRank7"
+type = "uint32"
+
+[[fields]]
+name = "SpellRank8"
+type = "uint32"
+
+[[fields]]
+name = "SpellRank9"
+type = "uint32"
+
+[[fields]]
+name = "PrereqTalent1"
+type = "uint32"
+
+[[fields]]
+name = "PrereqTalent2"
+type = "uint32"
+
+[[fields]]
+name = "PrereqTalent3"
+type = "uint32"
+
+[[fields]]
+name = "PrereqRank1"
+type = "uint32"
+
+[[fields]]
+name = "PrereqRank2"
+type = "uint32"
+
+[[fields]]
+name = "PrereqRank3"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "RequiredSpellID"
+type = "uint32"

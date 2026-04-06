@@ -1,0 +1,37 @@
+[table]
+name = "PetPersonality"
+build = "3.3.5a"
+record_size = 96
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "HappinessThreshold1"
+type = "int32"
+
+[[fields]]
+name = "HappinessThreshold2"
+type = "int32"
+
+[[fields]]
+name = "HappinessThreshold3"
+type = "int32"
+
+[[fields]]
+name = "HappinessDamage1"
+type = "float32"
+
+[[fields]]
+name = "HappinessDamage2"
+type = "float32"
+
+[[fields]]
+name = "HappinessDamage3"
+type = "float32"

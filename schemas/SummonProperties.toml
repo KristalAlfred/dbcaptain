@@ -1,0 +1,53 @@
+[table]
+name = "SummonProperties"
+build = "3.3.5a"
+record_size = 24
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Control"
+type = "enum"
+enum = "SummonControl"
+
+[[fields]]
+name = "Faction"
+type = "uint32"
+
+[[fields]]
+name = "Type"
+type = "enum"
+enum = "SummonType"
+
+[[fields]]
+name = "Slot"
+type = "int32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[enums.SummonControl]
+0 = "None"
+1 = "Guardian"
+2 = "Pet"
+3 = "Possessed"
+4 = "PossessedVehicle"
+5 = "Vehicle"
+
+[enums.SummonType]
+0 = "None"
+1 = "Pet"
+2 = "Guardian"
+3 = "Minion"
+4 = "Totem"
+5 = "MiniPet"
+6 = "Guardian2"
+7 = "Wild2"
+8 = "Wild3"
+9 = "Vehicle"
+10 = "Vehicle2"
+11 = "Lightwell"
+12 = "Jeeves"

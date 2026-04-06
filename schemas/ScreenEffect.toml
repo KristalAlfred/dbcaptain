@@ -1,0 +1,52 @@
+[table]
+name = "ScreenEffect"
+build = "3.3.5a"
+record_size = 40
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"
+
+[[fields]]
+name = "Effect"
+type = "enum"
+enum = "ScreenEffectType"
+
+[[fields]]
+name = "Param1"
+type = "uint32"
+
+[[fields]]
+name = "Param2"
+type = "uint32"
+
+[[fields]]
+name = "Param3"
+type = "uint32"
+
+[[fields]]
+name = "Param4"
+type = "uint32"
+
+[[fields]]
+name = "LightParamsID"
+type = "uint32"
+
+[[fields]]
+name = "SoundAmbienceID"
+type = "uint32"
+
+[[fields]]
+name = "ZoneMusicID"
+type = "uint32"
+
+[enums.ScreenEffectType]
+0 = "Glow"
+1 = "Death"
+2 = "NetherWorld"
+3 = "SwirlingFog"
+4 = "Unconscious"

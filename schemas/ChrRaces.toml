@@ -1,0 +1,87 @@
+[table]
+name = "ChrRaces"
+build = "3.3.5a"
+record_size = 268
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "FactionID"
+type = "uint32"
+
+[[fields]]
+name = "ExplorationSoundID"
+type = "uint32"
+
+[[fields]]
+name = "MaleDisplayID"
+type = "uint32"
+
+[[fields]]
+name = "FemaleDisplayID"
+type = "uint32"
+
+[[fields]]
+name = "ClientPrefix"
+type = "string_ref"
+
+[[fields]]
+name = "BaseLanguage"
+type = "uint32"
+
+[[fields]]
+name = "CreatureType"
+type = "uint32"
+
+[[fields]]
+name = "ResSicknessSpellID"
+type = "uint32"
+
+[[fields]]
+name = "SplashSoundID"
+type = "uint32"
+
+[[fields]]
+name = "ClientFileString"
+type = "string_ref"
+
+[[fields]]
+name = "CinematicSequenceID"
+type = "uint32"
+
+[[fields]]
+name = "NameNeutral"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "NameFemale"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "NameMale"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "FacialHairCustomization1"
+type = "string_ref"
+
+[[fields]]
+name = "FacialHairCustomization2"
+type = "string_ref"
+
+[[fields]]
+name = "HairCustomization"
+type = "string_ref"
+
+[[fields]]
+name = "RequiredExpansion"
+type = "uint32"

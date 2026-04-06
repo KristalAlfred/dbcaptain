@@ -1,0 +1,260 @@
+[table]
+name = "VehicleSeat"
+build = "3.3.5a"
+record_size = 256
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "AttachmentID"
+type = "uint32"
+
+[[fields]]
+name = "AttachmentOffsetX"
+type = "float32"
+
+[[fields]]
+name = "AttachmentOffsetY"
+type = "float32"
+
+[[fields]]
+name = "AttachmentOffsetZ"
+type = "float32"
+
+[[fields]]
+name = "EnterPreDelay"
+type = "float32"
+
+[[fields]]
+name = "EnterSpeed"
+type = "float32"
+
+[[fields]]
+name = "EnterGravity"
+type = "float32"
+
+[[fields]]
+name = "EnterMinDuration"
+type = "float32"
+
+[[fields]]
+name = "EnterMaxDuration"
+type = "float32"
+
+[[fields]]
+name = "EnterMinArcHeight"
+type = "float32"
+
+[[fields]]
+name = "EnterMaxArcHeight"
+type = "float32"
+
+[[fields]]
+name = "EnterAnimStart"
+type = "uint32"
+
+[[fields]]
+name = "EnterAnimLoop"
+type = "uint32"
+
+[[fields]]
+name = "RideAnimStart"
+type = "uint32"
+
+[[fields]]
+name = "RideAnimLoop"
+type = "uint32"
+
+[[fields]]
+name = "RideUpperAnimStart"
+type = "uint32"
+
+[[fields]]
+name = "RideUpperAnimLoop"
+type = "uint32"
+
+[[fields]]
+name = "ExitPreDelay"
+type = "float32"
+
+[[fields]]
+name = "ExitSpeed"
+type = "float32"
+
+[[fields]]
+name = "ExitGravity"
+type = "float32"
+
+[[fields]]
+name = "ExitMinDuration"
+type = "float32"
+
+[[fields]]
+name = "ExitMaxDuration"
+type = "float32"
+
+[[fields]]
+name = "ExitMinArcHeight"
+type = "float32"
+
+[[fields]]
+name = "ExitMaxArcHeight"
+type = "float32"
+
+[[fields]]
+name = "ExitAnimStart"
+type = "uint32"
+
+[[fields]]
+name = "ExitAnimLoop"
+type = "uint32"
+
+[[fields]]
+name = "ExitAnimEnd"
+type = "uint32"
+
+[[fields]]
+name = "PassengerYaw"
+type = "float32"
+
+[[fields]]
+name = "PassengerPitch"
+type = "float32"
+
+[[fields]]
+name = "PassengerRoll"
+type = "float32"
+
+[[fields]]
+name = "PassengerAttachmentID"
+type = "uint32"
+
+[[fields]]
+name = "VehicleEnterAnim"
+type = "uint32"
+
+[[fields]]
+name = "VehicleExitAnim"
+type = "uint32"
+
+[[fields]]
+name = "VehicleRideAnimLoop"
+type = "uint32"
+
+[[fields]]
+name = "VehicleEnterAnimBone"
+type = "uint32"
+
+[[fields]]
+name = "VehicleExitAnimBone"
+type = "uint32"
+
+[[fields]]
+name = "VehicleRideAnimLoopBone"
+type = "uint32"
+
+[[fields]]
+name = "VehicleEnterAnimDelay"
+type = "float32"
+
+[[fields]]
+name = "VehicleExitAnimDelay"
+type = "float32"
+
+[[fields]]
+name = "VehicleAbilityDisplay"
+type = "uint32"
+
+[[fields]]
+name = "EnterUISoundID"
+type = "uint32"
+
+[[fields]]
+name = "ExitUISoundID"
+type = "uint32"
+
+[[fields]]
+name = "UISkin"
+type = "uint32"
+
+[[fields]]
+name = "FlagsB"
+type = "flags"
+
+[[fields]]
+name = "CameraEnteringDelay"
+type = "float32"
+
+[[fields]]
+name = "CameraEnteringDuration"
+type = "float32"
+
+[[fields]]
+name = "CameraExitingDelay"
+type = "float32"
+
+[[fields]]
+name = "CameraExitingDuration"
+type = "float32"
+
+[[fields]]
+name = "CameraOffsetX"
+type = "float32"
+
+[[fields]]
+name = "CameraOffsetY"
+type = "float32"
+
+[[fields]]
+name = "CameraOffsetZ"
+type = "float32"
+
+[[fields]]
+name = "CameraPosChaseRate"
+type = "float32"
+
+[[fields]]
+name = "CameraFacingChaseRate"
+type = "float32"
+
+[[fields]]
+name = "CameraEnteringZoom"
+type = "float32"
+
+[[fields]]
+name = "CameraSeatZoomMin"
+type = "float32"
+
+[[fields]]
+name = "CameraSeatZoomMax"
+type = "float32"
+
+[[fields]]
+name = "EnterAnimKitID"
+type = "uint32"
+
+[[fields]]
+name = "RideAnimKitID"
+type = "uint32"
+
+[[fields]]
+name = "ExitAnimKitID"
+type = "uint32"
+
+[[fields]]
+name = "VehicleEnterAnimKitID"
+type = "uint32"
+
+[[fields]]
+name = "VehicleRideAnimKitID"
+type = "uint32"
+
+[[fields]]
+name = "VehicleExitAnimKitID"
+type = "uint32"

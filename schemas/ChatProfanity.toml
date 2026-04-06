@@ -1,0 +1,16 @@
+[table]
+name = "ChatProfanity"
+build = "3.3.5a"
+record_size = 12
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "DirtyWord"
+type = "string_ref"
+
+[[fields]]
+name = "LanguageID"
+type = "uint32"

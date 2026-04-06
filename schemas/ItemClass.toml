@@ -1,0 +1,21 @@
+[table]
+name = "ItemClass"
+build = "3.3.5a"
+record_size = 80
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SubClassMapID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "ClassName"
+type = "locale_string"
+locales = 9

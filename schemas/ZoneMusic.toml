@@ -1,0 +1,36 @@
+[table]
+name = "ZoneMusic"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SetName"
+type = "string_ref"
+
+[[fields]]
+name = "SilenceIntervalMinDay"
+type = "uint32"
+
+[[fields]]
+name = "SilenceIntervalMinNight"
+type = "uint32"
+
+[[fields]]
+name = "SilenceIntervalMaxDay"
+type = "uint32"
+
+[[fields]]
+name = "SilenceIntervalMaxNight"
+type = "uint32"
+
+[[fields]]
+name = "SoundDay"
+type = "uint32"
+
+[[fields]]
+name = "SoundNight"
+type = "uint32"

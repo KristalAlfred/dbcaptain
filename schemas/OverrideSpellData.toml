@@ -1,0 +1,56 @@
+[table]
+name = "OverrideSpellData"
+build = "3.3.5a"
+record_size = 52
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SpellID1"
+type = "uint32"
+
+[[fields]]
+name = "SpellID2"
+type = "uint32"
+
+[[fields]]
+name = "SpellID3"
+type = "uint32"
+
+[[fields]]
+name = "SpellID4"
+type = "uint32"
+
+[[fields]]
+name = "SpellID5"
+type = "uint32"
+
+[[fields]]
+name = "SpellID6"
+type = "uint32"
+
+[[fields]]
+name = "SpellID7"
+type = "uint32"
+
+[[fields]]
+name = "SpellID8"
+type = "uint32"
+
+[[fields]]
+name = "SpellID9"
+type = "uint32"
+
+[[fields]]
+name = "SpellID10"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "PlayerActionbarFileDataID"
+type = "uint32"

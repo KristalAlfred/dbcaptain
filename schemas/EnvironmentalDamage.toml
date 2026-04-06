@@ -1,0 +1,25 @@
+[table]
+name = "EnvironmentalDamage"
+build = "3.3.5a"
+record_size = 12
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "EnumID"
+type = "enum"
+enum = "EnvironmentalDamageType"
+
+[[fields]]
+name = "VisualKitID"
+type = "uint32"
+
+[enums.EnvironmentalDamageType]
+0 = "Exhaustion"
+1 = "Drowning"
+2 = "Falling"
+3 = "Lava"
+4 = "Slime"
+5 = "Fire"

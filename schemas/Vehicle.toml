@@ -1,0 +1,164 @@
+[table]
+name = "Vehicle"
+build = "3.3.5a"
+record_size = 160
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "TurnSpeed"
+type = "float32"
+
+[[fields]]
+name = "PitchSpeed"
+type = "float32"
+
+[[fields]]
+name = "PitchMin"
+type = "float32"
+
+[[fields]]
+name = "PitchMax"
+type = "float32"
+
+[[fields]]
+name = "SeatID1"
+type = "uint32"
+
+[[fields]]
+name = "SeatID2"
+type = "uint32"
+
+[[fields]]
+name = "SeatID3"
+type = "uint32"
+
+[[fields]]
+name = "SeatID4"
+type = "uint32"
+
+[[fields]]
+name = "SeatID5"
+type = "uint32"
+
+[[fields]]
+name = "SeatID6"
+type = "uint32"
+
+[[fields]]
+name = "SeatID7"
+type = "uint32"
+
+[[fields]]
+name = "SeatID8"
+type = "uint32"
+
+[[fields]]
+name = "MouseLookOffsetPitch"
+type = "float32"
+
+[[fields]]
+name = "CameraFadeDistScalarMin"
+type = "float32"
+
+[[fields]]
+name = "CameraFadeDistScalarMax"
+type = "float32"
+
+[[fields]]
+name = "CameraPitchOffset"
+type = "float32"
+
+[[fields]]
+name = "FacingLimitRight"
+type = "float32"
+
+[[fields]]
+name = "FacingLimitLeft"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtTurnLingering"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtPitchLingering"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtMouseLingering"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtEndOpacity"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtArcSpeed"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtArcRepeat"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtArcWidth"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtImpactRadius1"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtImpactRadius2"
+type = "float32"
+
+[[fields]]
+name = "MsslTrgtArcTexture"
+type = "string_ref"
+
+[[fields]]
+name = "MsslTrgtImpactTexture"
+type = "string_ref"
+
+[[fields]]
+name = "MsslTrgtImpactModel1"
+type = "string_ref"
+
+[[fields]]
+name = "MsslTrgtImpactModel2"
+type = "string_ref"
+
+[[fields]]
+name = "CameraYawOffset"
+type = "float32"
+
+[[fields]]
+name = "LocomotionType"
+type = "uint32"
+
+[[fields]]
+name = "MsslTrgtImpactTexRadius"
+type = "float32"
+
+[[fields]]
+name = "SeatIndicatorType"
+type = "uint32"
+
+[[fields]]
+name = "PowerDisplay1"
+type = "uint32"
+
+[[fields]]
+name = "PowerDisplay2"
+type = "uint32"
+
+[[fields]]
+name = "PowerDisplay3"
+type = "uint32"

@@ -1,0 +1,24 @@
+[table]
+name = "EmotesTextSound"
+build = "3.3.5a"
+record_size = 20
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "EmotesTextID"
+type = "uint32"
+
+[[fields]]
+name = "RaceID"
+type = "uint32"
+
+[[fields]]
+name = "SexID"
+type = "uint32"
+
+[[fields]]
+name = "SoundID"
+type = "uint32"

@@ -1,0 +1,22 @@
+[table]
+name = "Achievement_Category"
+build = "3.3.5a"
+record_size = 80
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ParentID"
+type = "int32"
+description = "-1 if root category"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "OrderInUI"
+type = "uint32"

@@ -1,0 +1,46 @@
+[table]
+name = "ParticleColor"
+build = "3.3.5a"
+record_size = 40
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+# Colors encoded as 0xAARRGGBB unsigned integers
+
+[[fields]]
+name = "Start1"
+type = "uint32"
+
+[[fields]]
+name = "Start2"
+type = "uint32"
+
+[[fields]]
+name = "Start3"
+type = "uint32"
+
+[[fields]]
+name = "Mid1"
+type = "uint32"
+
+[[fields]]
+name = "Mid2"
+type = "uint32"
+
+[[fields]]
+name = "Mid3"
+type = "uint32"
+
+[[fields]]
+name = "End1"
+type = "uint32"
+
+[[fields]]
+name = "End2"
+type = "uint32"
+
+[[fields]]
+name = "End3"
+type = "uint32"

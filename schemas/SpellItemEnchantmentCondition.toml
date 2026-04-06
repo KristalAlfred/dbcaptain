@@ -1,0 +1,128 @@
+[table]
+name = "SpellItemEnchantmentCondition"
+build = "3.3.5a"
+record_size = 124
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "GemColor1"
+type = "uint32"
+
+[[fields]]
+name = "GemColor2"
+type = "uint32"
+
+[[fields]]
+name = "GemColor3"
+type = "uint32"
+
+[[fields]]
+name = "GemColor4"
+type = "uint32"
+
+[[fields]]
+name = "GemColor5"
+type = "uint32"
+
+[[fields]]
+name = "LTOperand1"
+type = "uint32"
+
+[[fields]]
+name = "LTOperand2"
+type = "uint32"
+
+[[fields]]
+name = "LTOperand3"
+type = "uint32"
+
+[[fields]]
+name = "LTOperand4"
+type = "uint32"
+
+[[fields]]
+name = "LTOperand5"
+type = "uint32"
+
+[[fields]]
+name = "Comparator1"
+type = "uint32"
+
+[[fields]]
+name = "Comparator2"
+type = "uint32"
+
+[[fields]]
+name = "Comparator3"
+type = "uint32"
+
+[[fields]]
+name = "Comparator4"
+type = "uint32"
+
+[[fields]]
+name = "Comparator5"
+type = "uint32"
+
+[[fields]]
+name = "CompareColor1"
+type = "uint32"
+
+[[fields]]
+name = "CompareColor2"
+type = "uint32"
+
+[[fields]]
+name = "CompareColor3"
+type = "uint32"
+
+[[fields]]
+name = "CompareColor4"
+type = "uint32"
+
+[[fields]]
+name = "CompareColor5"
+type = "uint32"
+
+[[fields]]
+name = "Value1"
+type = "uint32"
+
+[[fields]]
+name = "Value2"
+type = "uint32"
+
+[[fields]]
+name = "Value3"
+type = "uint32"
+
+[[fields]]
+name = "Value4"
+type = "uint32"
+
+[[fields]]
+name = "Value5"
+type = "uint32"
+
+[[fields]]
+name = "Logic1"
+type = "uint32"
+
+[[fields]]
+name = "Logic2"
+type = "uint32"
+
+[[fields]]
+name = "Logic3"
+type = "uint32"
+
+[[fields]]
+name = "Logic4"
+type = "uint32"
+
+[[fields]]
+name = "Logic5"
+type = "uint32"

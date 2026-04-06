@@ -1,0 +1,38 @@
+[table]
+name = "SpellRange"
+build = "3.3.5a"
+record_size = 160
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MinimumRangeHostile"
+type = "float32"
+
+[[fields]]
+name = "MinimumRangeFriend"
+type = "float32"
+
+[[fields]]
+name = "MaximumRangeHostile"
+type = "float32"
+
+[[fields]]
+name = "MaximumRangeFriend"
+type = "float32"
+
+[[fields]]
+name = "Type"
+type = "int32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 16
+
+[[fields]]
+name = "ShortName"
+type = "locale_string"
+locales = 16

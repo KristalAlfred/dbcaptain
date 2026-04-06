@@ -1,0 +1,80 @@
+[table]
+name = "GameObjectDisplayInfo"
+build = "3.3.5a"
+record_size = 76
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ModelName"
+type = "string_ref"
+
+[[fields]]
+name = "SoundStand"
+type = "uint32"
+
+[[fields]]
+name = "SoundOpen"
+type = "uint32"
+
+[[fields]]
+name = "SoundLoop"
+type = "uint32"
+
+[[fields]]
+name = "SoundClose"
+type = "uint32"
+
+[[fields]]
+name = "SoundDestroy"
+type = "uint32"
+
+[[fields]]
+name = "SoundOpened"
+type = "uint32"
+
+[[fields]]
+name = "SoundCustom0"
+type = "uint32"
+
+[[fields]]
+name = "SoundCustom1"
+type = "uint32"
+
+[[fields]]
+name = "SoundCustom2"
+type = "uint32"
+
+[[fields]]
+name = "SoundCustom3"
+type = "uint32"
+
+[[fields]]
+name = "GeoBoxMinX"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMinY"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMinZ"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMaxX"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMaxY"
+type = "float32"
+
+[[fields]]
+name = "GeoBoxMaxZ"
+type = "float32"
+
+[[fields]]
+name = "ObjectEffectPackageID"
+type = "uint32"

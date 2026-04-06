@@ -1,0 +1,20 @@
+[table]
+name = "ObjectEffectPackageElem"
+build = "3.3.5a"
+record_size = 16
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ObjectEffectPackageID"
+type = "uint32"
+
+[[fields]]
+name = "ObjectEffectGroupID"
+type = "uint32"
+
+[[fields]]
+name = "StateType"
+type = "uint32"

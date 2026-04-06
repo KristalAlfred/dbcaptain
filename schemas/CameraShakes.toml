@@ -1,0 +1,47 @@
+[table]
+name = "CameraShakes"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ShakeType"
+type = "enum"
+enum = "CameraShakeType"
+
+[[fields]]
+name = "Direction"
+type = "enum"
+enum = "CameraDir"
+
+[[fields]]
+name = "Amplitude"
+type = "float32"
+
+[[fields]]
+name = "Frequency"
+type = "float32"
+
+[[fields]]
+name = "Duration"
+type = "float32"
+
+[[fields]]
+name = "Phase"
+type = "float32"
+
+[[fields]]
+name = "Coefficient"
+type = "float32"
+
+[enums.CameraShakeType]
+0 = "Sine"
+1 = "DecayedSine"
+
+[enums.CameraDir]
+0 = "Forward"
+1 = "Right"
+2 = "Up"

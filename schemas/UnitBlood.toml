@@ -1,0 +1,44 @@
+[table]
+name = "UnitBlood"
+build = "3.3.5a"
+record_size = 40
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "CombatBloodSpurtFront1"
+type = "uint32"
+
+[[fields]]
+name = "CombatBloodSpurtFront2"
+type = "uint32"
+
+[[fields]]
+name = "CombatBloodSpurtBack1"
+type = "uint32"
+
+[[fields]]
+name = "CombatBloodSpurtBack2"
+type = "uint32"
+
+[[fields]]
+name = "GroundBlood1"
+type = "string_ref"
+
+[[fields]]
+name = "GroundBlood2"
+type = "string_ref"
+
+[[fields]]
+name = "GroundBlood3"
+type = "string_ref"
+
+[[fields]]
+name = "GroundBlood4"
+type = "string_ref"
+
+[[fields]]
+name = "GroundBlood5"
+type = "string_ref"

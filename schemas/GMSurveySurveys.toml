@@ -1,0 +1,68 @@
+[table]
+name = "GMSurveySurveys"
+build = "3.3.5a"
+record_size = 64
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID1"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID2"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID3"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID4"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID5"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID6"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID7"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID8"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID9"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID10"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID11"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID12"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID13"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID14"
+type = "uint32"
+
+[[fields]]
+name = "QuestionID15"
+type = "uint32"

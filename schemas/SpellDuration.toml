@@ -1,0 +1,24 @@
+[table]
+name = "SpellDuration"
+build = "3.3.5a"
+record_size = 16
+
+[[fields]]
+name = "ID"
+type = "uint32"
+description = "Primary key"
+
+[[fields]]
+name = "BaseDuration"
+type = "uint32"
+description = "Duration in milliseconds"
+
+[[fields]]
+name = "PerLevel"
+type = "int32"
+description = "Duration change per caster level (ms)"
+
+[[fields]]
+name = "MaximumDuration"
+type = "int32"
+description = "Hard cap in milliseconds"

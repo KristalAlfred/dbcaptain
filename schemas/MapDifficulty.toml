@@ -1,0 +1,33 @@
+[table]
+name = "MapDifficulty"
+build = "3.3.5a"
+record_size = 92
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty"
+type = "uint32"
+
+[[fields]]
+name = "Message"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "RaidDuration"
+type = "uint32"
+
+[[fields]]
+name = "MaxPlayers"
+type = "uint32"
+
+[[fields]]
+name = "DifficultyString"
+type = "string_ref"

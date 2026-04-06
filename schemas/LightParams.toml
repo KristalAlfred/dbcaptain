@@ -1,0 +1,40 @@
+[table]
+name = "LightParams"
+build = "3.3.5a"
+record_size = 36
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "HighlightSky"
+type = "uint32"
+
+[[fields]]
+name = "LightSkyboxID"
+type = "uint32"
+
+[[fields]]
+name = "Glow"
+type = "float32"
+
+[[fields]]
+name = "WaterShallowAlpha"
+type = "float32"
+
+[[fields]]
+name = "WaterDeepAlpha"
+type = "float32"
+
+[[fields]]
+name = "OceanShallowAlpha"
+type = "float32"
+
+[[fields]]
+name = "OceanDeepAlpha"
+type = "float32"
+
+[[fields]]
+name = "Flags"
+type = "flags"

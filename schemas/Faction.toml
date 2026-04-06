@@ -1,0 +1,106 @@
+[table]
+name = "Faction"
+build = "3.3.5a"
+record_size = 228
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ReputationIndex"
+type = "int32"
+
+[[fields]]
+name = "ReputationRaceMask1"
+type = "flags"
+
+[[fields]]
+name = "ReputationRaceMask2"
+type = "flags"
+
+[[fields]]
+name = "ReputationRaceMask3"
+type = "flags"
+
+[[fields]]
+name = "ReputationRaceMask4"
+type = "flags"
+
+[[fields]]
+name = "ReputationClassMask1"
+type = "flags"
+
+[[fields]]
+name = "ReputationClassMask2"
+type = "flags"
+
+[[fields]]
+name = "ReputationClassMask3"
+type = "flags"
+
+[[fields]]
+name = "ReputationClassMask4"
+type = "flags"
+
+[[fields]]
+name = "ReputationBase1"
+type = "int32"
+
+[[fields]]
+name = "ReputationBase2"
+type = "int32"
+
+[[fields]]
+name = "ReputationBase3"
+type = "int32"
+
+[[fields]]
+name = "ReputationBase4"
+type = "int32"
+
+[[fields]]
+name = "ReputationFlags1"
+type = "flags"
+
+[[fields]]
+name = "ReputationFlags2"
+type = "flags"
+
+[[fields]]
+name = "ReputationFlags3"
+type = "flags"
+
+[[fields]]
+name = "ReputationFlags4"
+type = "flags"
+
+[[fields]]
+name = "ParentFactionID"
+type = "uint32"
+
+[[fields]]
+name = "ParentFactionMod1"
+type = "float32"
+
+[[fields]]
+name = "ParentFactionMod2"
+type = "float32"
+
+[[fields]]
+name = "ParentFactionCap1"
+type = "uint32"
+
+[[fields]]
+name = "ParentFactionCap2"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Description"
+type = "locale_string"
+locales = 9

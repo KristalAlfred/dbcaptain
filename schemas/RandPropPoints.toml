@@ -1,0 +1,68 @@
+[table]
+name = "RandPropPoints"
+build = "3.3.5a"
+record_size = 64
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Epic1"
+type = "uint32"
+
+[[fields]]
+name = "Epic2"
+type = "uint32"
+
+[[fields]]
+name = "Epic3"
+type = "uint32"
+
+[[fields]]
+name = "Epic4"
+type = "uint32"
+
+[[fields]]
+name = "Epic5"
+type = "uint32"
+
+[[fields]]
+name = "Superior1"
+type = "uint32"
+
+[[fields]]
+name = "Superior2"
+type = "uint32"
+
+[[fields]]
+name = "Superior3"
+type = "uint32"
+
+[[fields]]
+name = "Superior4"
+type = "uint32"
+
+[[fields]]
+name = "Superior5"
+type = "uint32"
+
+[[fields]]
+name = "Good1"
+type = "uint32"
+
+[[fields]]
+name = "Good2"
+type = "uint32"
+
+[[fields]]
+name = "Good3"
+type = "uint32"
+
+[[fields]]
+name = "Good4"
+type = "uint32"
+
+[[fields]]
+name = "Good5"
+type = "uint32"

@@ -1,0 +1,28 @@
+[table]
+name = "CharHairGeosets"
+build = "3.3.5a"
+record_size = 24
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "RaceID"
+type = "uint32"
+
+[[fields]]
+name = "SexID"
+type = "uint32"
+
+[[fields]]
+name = "VariationID"
+type = "uint32"
+
+[[fields]]
+name = "GeosetID"
+type = "uint32"
+
+[[fields]]
+name = "Showscalp"
+type = "uint32"

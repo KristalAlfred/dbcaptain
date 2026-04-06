@@ -1,0 +1,13 @@
+[table]
+name = "BankBagSlotPrices"
+build = "3.3.5a"
+record_size = 8
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Cost"
+type = "uint32"
+description = "Price in copper"

@@ -1,0 +1,17 @@
+[table]
+name = "ItemSubClassMask"
+build = "3.3.5a"
+record_size = 76
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SubClassMask"
+type = "flags"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9

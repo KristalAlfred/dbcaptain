@@ -1,0 +1,37 @@
+[table]
+name = "TalentTab"
+build = "3.3.5a"
+record_size = 96
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "SpellIconID"
+type = "uint32"
+
+[[fields]]
+name = "Races"
+type = "flags"
+
+[[fields]]
+name = "Classes"
+type = "flags"
+
+[[fields]]
+name = "CreatureFamily"
+type = "flags"
+
+[[fields]]
+name = "OrderIndex"
+type = "uint32"
+
+[[fields]]
+name = "BackgroundFile"
+type = "string_ref"

@@ -1,0 +1,85 @@
+[table]
+name = "AreaTable"
+build = "3.3.5a"
+record_size = 144
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "ParentAreaID"
+type = "uint32"
+
+[[fields]]
+name = "AreaBit"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "SoundProviderPreferencesID"
+type = "uint32"
+
+[[fields]]
+name = "UnderwaterSoundProviderPreferencesID"
+type = "uint32"
+
+[[fields]]
+name = "SoundAmbienceID"
+type = "uint32"
+
+[[fields]]
+name = "ZoneMusicID"
+type = "uint32"
+
+[[fields]]
+name = "ZoneIntroMusicTableID"
+type = "uint32"
+
+[[fields]]
+name = "ExplorationLevel"
+type = "int32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "FactionGroup"
+type = "uint32"
+
+[[fields]]
+name = "LiquidTypeID_1"
+type = "uint32"
+
+[[fields]]
+name = "LiquidTypeID_2"
+type = "uint32"
+
+[[fields]]
+name = "LiquidTypeID_3"
+type = "uint32"
+
+[[fields]]
+name = "LiquidTypeID_4"
+type = "uint32"
+
+[[fields]]
+name = "MinElevation"
+type = "float32"
+
+[[fields]]
+name = "AmbientMultiplier"
+type = "float32"
+
+[[fields]]
+name = "LightID"
+type = "uint32"

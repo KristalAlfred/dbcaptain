@@ -1,0 +1,40 @@
+[table]
+name = "WorldMapTransforms"
+build = "3.3.5a"
+record_size = 36
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "RegionMinX"
+type = "float32"
+
+[[fields]]
+name = "RegionMinY"
+type = "float32"
+
+[[fields]]
+name = "RegionMaxX"
+type = "float32"
+
+[[fields]]
+name = "RegionMaxY"
+type = "float32"
+
+[[fields]]
+name = "NewMapID"
+type = "uint32"
+
+[[fields]]
+name = "RegionOffsetX"
+type = "float32"
+
+[[fields]]
+name = "RegionOffsetY"
+type = "float32"

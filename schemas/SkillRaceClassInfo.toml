@@ -1,0 +1,36 @@
+[table]
+name = "SkillRaceClassInfo"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "SkillID"
+type = "uint32"
+
+[[fields]]
+name = "RaceMask"
+type = "flags"
+
+[[fields]]
+name = "ClassMask"
+type = "flags"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "MinLevel"
+type = "uint32"
+
+[[fields]]
+name = "SkillTierID"
+type = "uint32"
+
+[[fields]]
+name = "SkillCostID"
+type = "uint32"

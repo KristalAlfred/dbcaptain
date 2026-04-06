@@ -1,0 +1,60 @@
+[table]
+name = "FactionTemplate"
+build = "3.3.5a"
+record_size = 56
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "FactionID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "FactionGroup"
+type = "flags"
+
+[[fields]]
+name = "FriendGroup"
+type = "flags"
+
+[[fields]]
+name = "EnemyGroup"
+type = "flags"
+
+[[fields]]
+name = "EnemyFaction1"
+type = "uint32"
+
+[[fields]]
+name = "EnemyFaction2"
+type = "uint32"
+
+[[fields]]
+name = "EnemyFaction3"
+type = "uint32"
+
+[[fields]]
+name = "EnemyFaction4"
+type = "uint32"
+
+[[fields]]
+name = "FriendFaction1"
+type = "uint32"
+
+[[fields]]
+name = "FriendFaction2"
+type = "uint32"
+
+[[fields]]
+name = "FriendFaction3"
+type = "uint32"
+
+[[fields]]
+name = "FriendFaction4"
+type = "uint32"

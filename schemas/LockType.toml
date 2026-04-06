@@ -1,0 +1,27 @@
+[table]
+name = "LockType"
+build = "3.3.5a"
+record_size = 212
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "ResourceName"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Verb"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "CursorName"
+type = "string_ref"

@@ -1,0 +1,93 @@
+[table]
+name = "SpellItemEnchantment"
+build = "3.3.5a"
+record_size = 152
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Charges"
+type = "uint32"
+
+[[fields]]
+name = "Effect1"
+type = "uint32"
+
+[[fields]]
+name = "Effect2"
+type = "uint32"
+
+[[fields]]
+name = "Effect3"
+type = "uint32"
+
+[[fields]]
+name = "EffectPointsMin1"
+type = "int32"
+
+[[fields]]
+name = "EffectPointsMin2"
+type = "int32"
+
+[[fields]]
+name = "EffectPointsMin3"
+type = "int32"
+
+[[fields]]
+name = "EffectPointsMax1"
+type = "int32"
+
+[[fields]]
+name = "EffectPointsMax2"
+type = "int32"
+
+[[fields]]
+name = "EffectPointsMax3"
+type = "int32"
+
+[[fields]]
+name = "EffectArg1"
+type = "uint32"
+
+[[fields]]
+name = "EffectArg2"
+type = "uint32"
+
+[[fields]]
+name = "EffectArg3"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "ItemVisual"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "SrcItemID"
+type = "uint32"
+
+[[fields]]
+name = "ConditionID"
+type = "uint32"
+
+[[fields]]
+name = "RequiredSkillID"
+type = "uint32"
+
+[[fields]]
+name = "RequiredSkillRank"
+type = "uint32"
+
+[[fields]]
+name = "MinLevel"
+type = "uint32"

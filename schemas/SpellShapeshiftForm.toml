@@ -1,0 +1,89 @@
+[table]
+name = "SpellShapeshiftForm"
+build = "3.3.5a"
+record_size = 148
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "BonusActionBar"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "CreatureType"
+type = "uint32"
+
+[[fields]]
+name = "AttackIconID"
+type = "uint32"
+
+[[fields]]
+name = "CombatRoundTime"
+type = "uint32"
+
+[[fields]]
+name = "CreatureDisplayID1"
+type = "uint32"
+
+[[fields]]
+name = "CreatureDisplayID2"
+type = "uint32"
+
+[[fields]]
+name = "CreatureDisplayID3"
+type = "uint32"
+
+[[fields]]
+name = "CreatureDisplayID4"
+type = "uint32"
+
+[[fields]]
+name = "PresetSpellID1"
+type = "uint32"
+
+[[fields]]
+name = "PresetSpellID2"
+type = "uint32"
+
+[[fields]]
+name = "PresetSpellID3"
+type = "uint32"
+
+[[fields]]
+name = "PresetSpellID4"
+type = "uint32"
+
+[[fields]]
+name = "PresetSpellID5"
+type = "uint32"
+
+[[fields]]
+name = "PresetSpellID6"
+type = "uint32"
+
+[[fields]]
+name = "PresetSpellID7"
+type = "uint32"
+
+[[fields]]
+name = "PresetSpellID8"
+type = "uint32"
+
+[[fields]]
+name = "MountTypeID"
+type = "uint32"
+
+[[fields]]
+name = "ExitSoundEntriesID"
+type = "uint32"

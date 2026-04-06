@@ -1,0 +1,224 @@
+[table]
+name = "Holidays"
+build = "3.3.5a"
+record_size = 220
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Duration1"
+type = "uint32"
+
+[[fields]]
+name = "Duration2"
+type = "uint32"
+
+[[fields]]
+name = "Duration3"
+type = "uint32"
+
+[[fields]]
+name = "Duration4"
+type = "uint32"
+
+[[fields]]
+name = "Duration5"
+type = "uint32"
+
+[[fields]]
+name = "Duration6"
+type = "uint32"
+
+[[fields]]
+name = "Duration7"
+type = "uint32"
+
+[[fields]]
+name = "Duration8"
+type = "uint32"
+
+[[fields]]
+name = "Duration9"
+type = "uint32"
+
+[[fields]]
+name = "Duration10"
+type = "uint32"
+
+[[fields]]
+name = "Date1"
+type = "uint32"
+
+[[fields]]
+name = "Date2"
+type = "uint32"
+
+[[fields]]
+name = "Date3"
+type = "uint32"
+
+[[fields]]
+name = "Date4"
+type = "uint32"
+
+[[fields]]
+name = "Date5"
+type = "uint32"
+
+[[fields]]
+name = "Date6"
+type = "uint32"
+
+[[fields]]
+name = "Date7"
+type = "uint32"
+
+[[fields]]
+name = "Date8"
+type = "uint32"
+
+[[fields]]
+name = "Date9"
+type = "uint32"
+
+[[fields]]
+name = "Date10"
+type = "uint32"
+
+[[fields]]
+name = "Date11"
+type = "uint32"
+
+[[fields]]
+name = "Date12"
+type = "uint32"
+
+[[fields]]
+name = "Date13"
+type = "uint32"
+
+[[fields]]
+name = "Date14"
+type = "uint32"
+
+[[fields]]
+name = "Date15"
+type = "uint32"
+
+[[fields]]
+name = "Date16"
+type = "uint32"
+
+[[fields]]
+name = "Date17"
+type = "uint32"
+
+[[fields]]
+name = "Date18"
+type = "uint32"
+
+[[fields]]
+name = "Date19"
+type = "uint32"
+
+[[fields]]
+name = "Date20"
+type = "uint32"
+
+[[fields]]
+name = "Date21"
+type = "uint32"
+
+[[fields]]
+name = "Date22"
+type = "uint32"
+
+[[fields]]
+name = "Date23"
+type = "uint32"
+
+[[fields]]
+name = "Date24"
+type = "uint32"
+
+[[fields]]
+name = "Date25"
+type = "uint32"
+
+[[fields]]
+name = "Date26"
+type = "uint32"
+
+[[fields]]
+name = "Region"
+type = "uint32"
+
+[[fields]]
+name = "Looping"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags1"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags2"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags3"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags4"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags5"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags6"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags7"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags8"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags9"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFlags10"
+type = "uint32"
+
+[[fields]]
+name = "HolidayNameID"
+type = "uint32"
+
+[[fields]]
+name = "HolidayDescriptionID"
+type = "uint32"
+
+[[fields]]
+name = "TextureFilename"
+type = "string_ref"
+
+[[fields]]
+name = "Priority"
+type = "uint32"
+
+[[fields]]
+name = "CalendarFilterType"
+type = "int32"
+
+[[fields]]
+name = "Flags"
+type = "flags"

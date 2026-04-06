@@ -1,0 +1,96 @@
+[table]
+name = "VideoHardware"
+build = "3.3.5a"
+record_size = 92
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "VendorID"
+type = "int32"
+
+[[fields]]
+name = "DeviceID"
+type = "int32"
+
+[[fields]]
+name = "FarclipIdx"
+type = "int32"
+
+[[fields]]
+name = "TerrainLODDistIdx"
+type = "int32"
+
+[[fields]]
+name = "TerrainShadowLOD"
+type = "int32"
+
+[[fields]]
+name = "DetailDoodadDensityIdx"
+type = "int32"
+
+[[fields]]
+name = "DetailDoodadAlpha"
+type = "int32"
+
+[[fields]]
+name = "AnimatingDoodadIdx"
+type = "int32"
+
+[[fields]]
+name = "Trilinear"
+type = "int32"
+
+[[fields]]
+name = "NumLights"
+type = "int32"
+
+[[fields]]
+name = "Specularity"
+type = "int32"
+
+[[fields]]
+name = "WaterLODIdx"
+type = "int32"
+
+[[fields]]
+name = "ParticleDensityIdx"
+type = "int32"
+
+[[fields]]
+name = "UnitDrawDistIdx"
+type = "int32"
+
+[[fields]]
+name = "SmallCullDistIdx"
+type = "int32"
+
+[[fields]]
+name = "ResolutionIdx"
+type = "int32"
+
+[[fields]]
+name = "BaseMipLevel"
+type = "int32"
+
+[[fields]]
+name = "OglOverrides"
+type = "string_ref"
+
+[[fields]]
+name = "D3dOverrides"
+type = "string_ref"
+
+[[fields]]
+name = "FixLag"
+type = "int32"
+
+[[fields]]
+name = "Multisample"
+type = "int32"
+
+[[fields]]
+name = "Atlasdisable"
+type = "int32"

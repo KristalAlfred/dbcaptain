@@ -1,0 +1,48 @@
+[table]
+name = "WorldMapArea"
+build = "3.3.5a"
+record_size = 44
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "AreaID"
+type = "uint32"
+
+[[fields]]
+name = "AreaName"
+type = "string_ref"
+
+[[fields]]
+name = "LocLeft"
+type = "float32"
+
+[[fields]]
+name = "LocRight"
+type = "float32"
+
+[[fields]]
+name = "LocTop"
+type = "float32"
+
+[[fields]]
+name = "LocBottom"
+type = "float32"
+
+[[fields]]
+name = "DisplayMapID"
+type = "uint32"
+
+[[fields]]
+name = "DefaultDungeonFloor"
+type = "uint32"
+
+[[fields]]
+name = "ParentWorldMapID"
+type = "uint32"

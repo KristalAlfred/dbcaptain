@@ -1,0 +1,32 @@
+[table]
+name = "SheatheSoundLookups"
+build = "3.3.5a"
+record_size = 28
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "ClassID"
+type = "uint32"
+
+[[fields]]
+name = "SubClassID"
+type = "uint32"
+
+[[fields]]
+name = "Material"
+type = "uint32"
+
+[[fields]]
+name = "CheckMaterial"
+type = "uint32"
+
+[[fields]]
+name = "SheatheSoundID"
+type = "uint32"
+
+[[fields]]
+name = "UnsheatheSoundID"
+type = "uint32"

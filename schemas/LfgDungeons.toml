@@ -1,0 +1,83 @@
+[table]
+name = "LfgDungeons"
+build = "3.3.5a"
+record_size = 196
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "MinLevel"
+type = "uint32"
+
+[[fields]]
+name = "MaxLevel"
+type = "uint32"
+
+[[fields]]
+name = "TargetLevel"
+type = "uint32"
+
+[[fields]]
+name = "TargetLevelMin"
+type = "uint32"
+
+[[fields]]
+name = "TargetLevelMax"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "DifficultyID"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "flags"
+
+[[fields]]
+name = "TypeID"
+type = "enum"
+enum = "LfgType"
+
+[[fields]]
+name = "Faction"
+type = "int32"
+
+[[fields]]
+name = "TextureFilename"
+type = "string_ref"
+
+[[fields]]
+name = "ExpansionLevel"
+type = "uint32"
+
+[[fields]]
+name = "OrderIndex"
+type = "uint32"
+
+[[fields]]
+name = "GroupID"
+type = "uint32"
+
+[[fields]]
+name = "Description"
+type = "locale_string"
+locales = 9
+
+[enums.LfgType]
+1 = "Dungeon"
+2 = "Raid"
+3 = "Quest"
+4 = "Zone"
+5 = "HeroicDungeon"
+6 = "Random"

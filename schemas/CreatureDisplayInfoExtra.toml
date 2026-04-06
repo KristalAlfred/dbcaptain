@@ -1,0 +1,88 @@
+[table]
+name = "CreatureDisplayInfoExtra"
+build = "3.3.5a"
+record_size = 84
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Race"
+type = "uint32"
+
+[[fields]]
+name = "Gender"
+type = "bool32"
+
+[[fields]]
+name = "SkinColor"
+type = "uint32"
+
+[[fields]]
+name = "FaceType"
+type = "uint32"
+
+[[fields]]
+name = "HairStyle"
+type = "uint32"
+
+[[fields]]
+name = "HairColor"
+type = "uint32"
+
+[[fields]]
+name = "BeardStyle"
+type = "uint32"
+
+[[fields]]
+name = "Helm"
+type = "uint32"
+
+[[fields]]
+name = "Shoulder"
+type = "uint32"
+
+[[fields]]
+name = "Shirt"
+type = "uint32"
+
+[[fields]]
+name = "Cuirass"
+type = "uint32"
+
+[[fields]]
+name = "Belt"
+type = "uint32"
+
+[[fields]]
+name = "Legs"
+type = "uint32"
+
+[[fields]]
+name = "Boots"
+type = "uint32"
+
+[[fields]]
+name = "Wrist"
+type = "uint32"
+
+[[fields]]
+name = "Gloves"
+type = "uint32"
+
+[[fields]]
+name = "Tabard"
+type = "uint32"
+
+[[fields]]
+name = "Cape"
+type = "uint32"
+
+[[fields]]
+name = "CanEquip"
+type = "bool32"
+
+[[fields]]
+name = "Texture"
+type = "string_ref"

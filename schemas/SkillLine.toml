@@ -1,0 +1,39 @@
+[table]
+name = "SkillLine"
+build = "3.3.5a"
+record_size = 224
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "CategoryID"
+type = "int32"
+
+[[fields]]
+name = "SkillCostsID"
+type = "uint32"
+
+[[fields]]
+name = "DisplayName"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "Description"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "SpellIconID"
+type = "uint32"
+
+[[fields]]
+name = "AlternateVerb"
+type = "locale_string"
+locales = 9
+
+[[fields]]
+name = "CanLink"
+type = "uint32"

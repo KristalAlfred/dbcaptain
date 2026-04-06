@@ -1,0 +1,24 @@
+[table]
+name = "ZoneIntroMusicTable"
+build = "3.3.5a"
+record_size = 20
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"
+
+[[fields]]
+name = "SoundID"
+type = "uint32"
+
+[[fields]]
+name = "Priority"
+type = "uint32"
+
+[[fields]]
+name = "MinDelayMinutes"
+type = "uint32"

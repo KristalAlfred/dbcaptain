@@ -1,0 +1,124 @@
+[table]
+name = "DurabilityCosts"
+build = "3.3.5a"
+record_size = 120
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost1"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost2"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost3"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost4"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost5"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost6"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost7"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost8"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost9"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost10"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost11"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost12"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost13"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost14"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost15"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost16"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost17"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost18"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost19"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost20"
+type = "uint32"
+
+[[fields]]
+name = "WeaponSubClassCost21"
+type = "uint32"
+
+[[fields]]
+name = "ArmorSubClassCost1"
+type = "uint32"
+
+[[fields]]
+name = "ArmorSubClassCost2"
+type = "uint32"
+
+[[fields]]
+name = "ArmorSubClassCost3"
+type = "uint32"
+
+[[fields]]
+name = "ArmorSubClassCost4"
+type = "uint32"
+
+[[fields]]
+name = "ArmorSubClassCost5"
+type = "uint32"
+
+[[fields]]
+name = "ArmorSubClassCost6"
+type = "uint32"
+
+[[fields]]
+name = "ArmorSubClassCost7"
+type = "uint32"
+
+[[fields]]
+name = "ArmorSubClassCost8"
+type = "uint32"

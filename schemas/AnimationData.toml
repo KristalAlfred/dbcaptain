@@ -1,0 +1,36 @@
+[table]
+name = "AnimationData"
+build = "3.3.5a"
+record_size = 32
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "Name"
+type = "string_ref"
+
+[[fields]]
+name = "WeaponFlags"
+type = "uint32"
+
+[[fields]]
+name = "BodyFlags"
+type = "uint32"
+
+[[fields]]
+name = "Flags"
+type = "uint32"
+
+[[fields]]
+name = "FallbackAnimationDataID"
+type = "uint32"
+
+[[fields]]
+name = "BehaviorID"
+type = "uint32"
+
+[[fields]]
+name = "BehaviorTier"
+type = "uint32"

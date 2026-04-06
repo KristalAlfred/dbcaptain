@@ -1,0 +1,32 @@
+[table]
+name = "VocalUISounds"
+build = "3.3.5a"
+record_size = 28
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "VocalUIEnum"
+type = "uint32"
+
+[[fields]]
+name = "RaceID"
+type = "uint32"
+
+[[fields]]
+name = "NormalSoundID1"
+type = "uint32"
+
+[[fields]]
+name = "NormalSoundID2"
+type = "uint32"
+
+[[fields]]
+name = "PissedSoundID1"
+type = "uint32"
+
+[[fields]]
+name = "PissedSoundID2"
+type = "uint32"

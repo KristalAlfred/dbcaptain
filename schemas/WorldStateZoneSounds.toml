@@ -1,0 +1,40 @@
+[table]
+name = "WorldStateZoneSounds"
+build = "3.3.5a"
+record_size = 36
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "WorldStateID"
+type = "uint32"
+
+[[fields]]
+name = "AreaID"
+type = "uint32"
+
+[[fields]]
+name = "WMOAreaID"
+type = "uint32"
+
+[[fields]]
+name = "ZoneIntroMusicTableID"
+type = "uint32"
+
+[[fields]]
+name = "ZoneIntroMusicID"
+type = "uint32"
+
+[[fields]]
+name = "ZoneMusicID"
+type = "uint32"
+
+[[fields]]
+name = "SoundAmbienceID"
+type = "uint32"
+
+[[fields]]
+name = "SoundProviderPreferencesID"
+type = "uint32"

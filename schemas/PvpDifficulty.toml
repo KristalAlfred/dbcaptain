@@ -1,0 +1,28 @@
+[table]
+name = "PvpDifficulty"
+build = "3.3.5a"
+record_size = 24
+
+[[fields]]
+name = "ID"
+type = "uint32"
+
+[[fields]]
+name = "MapID"
+type = "uint32"
+
+[[fields]]
+name = "RangeIndex"
+type = "uint32"
+
+[[fields]]
+name = "MinLevel"
+type = "uint32"
+
+[[fields]]
+name = "MaxLevel"
+type = "uint32"
+
+[[fields]]
+name = "Difficulty"
+type = "uint32"
